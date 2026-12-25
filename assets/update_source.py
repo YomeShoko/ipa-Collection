@@ -10,6 +10,7 @@ from playwright.sync_api import sync_playwright
 TARGET_URL = "https://git.hiwiki.org/zh-CN/platform/ios"
 EXTRA_SOURCE_URLS = [
     "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
 ]
 # 额外手动指定的 GitHub 仓库（每次自动抓取最新含 .ipa 的 Release）
 EXTRA_GITHUB_REPOS = [
@@ -147,7 +148,7 @@ def extract_gh_repo_key(app: dict) -> str | None:
 
 
 def fetch_extra_sources(urls: list[str]) -> list[dict]:
-    """拉取外部源，内置重试机制与 jsDelivr 备用镜像"""
+    """拉取外部源，内置重试机制与 jsDelivr 备用镜像（兼容 refs/heads/ 路径）"""
     extra_apps = []
     req_headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
@@ -155,9 +156,8 @@ def fetch_extra_sources(urls: list[str]) -> list[dict]:
     }
 
     for url in urls:
-        # 构造候选地址：原地址 + jsDelivr 备用镜像
         candidates = [url]
-        m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/([^/]+)/(.+)", url)
+        m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/(?:refs/heads/)?([^/]+)/(.+)", url)
         if m:
             owner, repo, branch, path = m.groups()
             candidates.append(f"https://cdn.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}")
@@ -230,7 +230,7 @@ def merge_and_deduplicate(extra_apps: list[dict], custom_apps: list[dict], hiwik
         merged.append(app)
 
     for app in extra_apps:
-        try_add(app, "ryP0")
+        try_add(app, "external")
 
     for app in custom_apps:
         try_add(app, "custom")
@@ -246,7 +246,7 @@ def merge_and_deduplicate(extra_apps: list[dict], custom_apps: list[dict], hiwik
 
 
 def main():
-    # 1. 拉取外部源（Sami-Wali/ryP0-repository）
+    # 1. 拉取外部源（ryP0-repository、AltGallery）
     extra_apps = fetch_extra_sources(EXTRA_SOURCE_URLS)
 
     # 2. 抓取额外手动指定的 GitHub 仓库（如 oilycn/Gnoix 最新 Release）
@@ -285,7 +285,7 @@ def main():
     source_data = {
         "name": "YomeShoko ipa-Collection",
         "identifier": "org.hiwiki.ios.sidestore",
-        "subtitle": f"自动合并 hiwiki、ryP0 与 Gnoix（去重后共 {len(apps)} 款应用）",
+        "subtitle": f"自动合并 hiwiki、ryP0、AltGallery 与 Gnoix（去重后共 {len(apps)} 款应用）",
         "sourceURL": f"https://raw.githubusercontent.com/{repo_slug}/main/{OUTPUT_FILE}",
         "website": TARGET_URL,
         "tintColor": "#007AFF",
