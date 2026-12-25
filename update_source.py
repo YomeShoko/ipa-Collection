@@ -7,7 +7,10 @@ import requests
 from playwright.sync_api import sync_playwright
 
 TARGET_URL = "https://git.hiwiki.org/zh-CN/platform/ios"
-OUTPUT_FILE = "YomeShoko_sourse.json"
+EXTRA_SOURCE_URLS = [
+    "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
+]
+OUTPUT_FILE = "source.json"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 GH_HEADERS = {
@@ -119,31 +122,123 @@ def fetch_latest_ipa_release(owner: str, repo: str, fallback_desc: str = "") -> 
     return None, "最近 15 个 Release 无 .ipa"
 
 
+def extract_gh_repo_key(app: dict) -> str | None:
+    """从应用的 downloadURL 中提取 GitHub 仓库标识 owner/repo（用于跨源去重）"""
+    urls = []
+    if app.get("downloadURL"):
+        urls.append(str(app["downloadURL"]))
+    for v in app.get("versions", []):
+        if isinstance(v, dict) and v.get("downloadURL"):
+            urls.append(str(v["downloadURL"]))
+
+    for u in urls:
+        m = re.search(r"github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", u, re.I)
+        if m:
+            owner, repo = m.group(1), m.group(2).replace(".git", "")
+            return f"{owner}/{repo}".lower()
+    return None
+
+
+def normalize_name(name: str) -> str:
+    """统一应用名格式（忽略大小写、空格和常见符号）"""
+    return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", str(name).lower())
+
+
+def fetch_extra_sources(urls: list[str]) -> list[dict]:
+    extra_apps = []
+    for url in urls:
+        try:
+            resp = requests.get(url, timeout=20)
+            resp.raise_for_status()
+            data = resp.json()
+            apps = data.get("apps", [])
+            if isinstance(apps, list):
+                print(f"已从外部源拉取 {len(apps)} 款应用: {url}")
+                extra_apps.extend(apps)
+        except Exception as e:
+            print(f"[警告] 拉取外部源失败 {url}: {e}")
+    return extra_apps
+
+
+def merge_and_deduplicate(extra_apps: list[dict], hiwiki_apps: list[dict]) -> list[dict]:
+    """合并外部源与 hiwiki 源，优先保留外部源（真实 Bundle ID 更完整）"""
+    merged = []
+    seen_bundles = set()
+    seen_gh_keys = set()
+    seen_names = set()
+    dup_count = 0
+
+    def try_add(app: dict, source_label: str):
+        nonlocal dup_count
+        if not isinstance(app, dict):
+            return
+
+        bundle_id = str(app.get("bundleIdentifier", "")).strip().lower()
+        name_key = normalize_name(app.get("name", ""))
+        gh_key = extract_gh_repo_key(app)
+
+        is_dup = (
+            (bundle_id and bundle_id in seen_bundles)
+            or (gh_key and gh_key in seen_gh_keys)
+            or (name_key and name_key in seen_names)
+        )
+        if is_dup:
+            dup_count += 1
+            print(f"[去重跳过] ({source_label}) {app.get('name')} [{bundle_id or gh_key}]")
+            return
+
+        if bundle_id:
+            seen_bundles.add(bundle_id)
+        if gh_key:
+            seen_gh_keys.add(gh_key)
+        if name_key:
+            seen_names.add(name_key)
+
+        merged.append(app)
+
+    # 先放外部源（ryP0-repository），确保保留其真实 bundleIdentifier 和图标
+    for app in extra_apps:
+        try_add(app, "ryP0")
+
+    # 再合入 hiwiki 抓取的应用，自动跳过重复项
+    for app in hiwiki_apps:
+        try_add(app, "hiwiki")
+
+    print(f"合并去重完成：外部源 {len(extra_apps)} 款 + hiwiki {len(hiwiki_apps)} 款 -> 共去重 {dup_count} 款，最终保留 {len(merged)} 款")
+    return merged
+
+
 def main():
+    # 1. 拉取外部源（Sami-Wali/ryP0-repository）
+    extra_apps = fetch_extra_sources(EXTRA_SOURCE_URLS)
+
+    # 2. 抓取 hiwiki 列表页数据
+    hiwiki_apps = []
     print(f"正在捕获列表页数据: {TARGET_URL}")
     payload_text = fetch_ios_payload()
 
-    if not payload_text:
-        print("未能捕获到 _payload.json！")
-        return
+    if payload_text:
+        repos = extract_repos_from_payload(payload_text)
+        print(f"从 _payload.json 成功解析出 {len(repos)} 个去重后的 GitHub 项目！")
 
-    repos = extract_repos_from_payload(payload_text)
-    print(f"从 _payload.json 成功解析出 {len(repos)} 个去重后的 GitHub 项目！")
+        for idx, item in enumerate(repos, start=1):
+            app_entry, status = fetch_latest_ipa_release(item["owner"], item["repo"], item.get("desc", ""))
+            if app_entry:
+                hiwiki_apps.append(app_entry)
+                print(f"[{idx}/{len(repos)}] [成功] {item['owner']}/{item['repo']} -> {app_entry['versions'][0]['version']}")
+            else:
+                print(f"[{idx}/{len(repos)}] [跳过] {item['owner']}/{item['repo']} ({status})")
+    else:
+        print("[警告] 未能捕获到 _payload.json，本次仅保留外部源内容")
 
-    apps = []
-    for idx, item in enumerate(repos, start=1):
-        app_entry, status = fetch_latest_ipa_release(item["owner"], item["repo"], item.get("desc", ""))
-        if app_entry:
-            apps.append(app_entry)
-            print(f"[{idx}/{len(repos)}] [成功] {item['owner']}/{item['repo']} -> {app_entry['versions'][0]['version']}")
-        else:
-            print(f"[{idx}/{len(repos)}] [跳过] {item['owner']}/{item['repo']} ({status})")
+    # 3. 合并并去重
+    apps = merge_and_deduplicate(extra_apps, hiwiki_apps)
 
     repo_slug = os.environ.get("GITHUB_REPOSITORY", "YomeShoko/ghIPA-store")
     source_data = {
-        "name": "YomeShoko GitHub Store",
+        "name": "GGitHub Store (Merged)",
         "identifier": "org.hiwiki.ios.sidestore",
-        "subtitle": f"自动同步自 git.hiwiki.org（当前收录 {len(apps)} 款含 IPA 项目）",
+        "subtitle": f"自动合并 hiwiki 与 ryP0 源（去重后共 {len(apps)} 款应用）",
         "sourceURL": f"https://raw.githubusercontent.com/{repo_slug}/main/{OUTPUT_FILE}",
         "website": TARGET_URL,
         "tintColor": "#007AFF",
@@ -154,7 +249,7 @@ def main():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(source_data, f, ensure_ascii=False, indent=2)
 
-    print(f"已写入 {OUTPUT_FILE}，共收录 {len(apps)} 款应用。")
+    print(f"已写入 {OUTPUT_FILE}，最终共收录 {len(apps)} 款应用。")
 
 
 if __name__ == "__main__":
