@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import time
 from datetime import datetime, timezone
 
 import requests
@@ -139,33 +140,63 @@ def extract_gh_repo_key(app: dict) -> str | None:
     return None
 
 
-def normalize_name(name: str) -> str:
-    """统一应用名格式（忽略大小写、空格和常见符号）"""
-    return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", str(name).lower())
-
-
 def fetch_extra_sources(urls: list[str]) -> list[dict]:
+    """拉取外部源，内置重试机制与 jsDelivr 备用镜像"""
     extra_apps = []
+    req_headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Accept": "application/json,text/plain,*/*",
+    }
+
     for url in urls:
-        try:
-            resp = requests.get(url, timeout=20)
-            resp.raise_for_status()
-            data = resp.json()
-            apps = data.get("apps", [])
-            if isinstance(apps, list):
-                print(f"已从外部源拉取 {len(apps)} 款应用: {url}")
-                extra_apps.extend(apps)
-        except Exception as e:
-            print(f"[警告] 拉取外部源失败 {url}: {e}")
+        # 构造候选地址：原地址 + jsDelivr 备用镜像
+        candidates = [url]
+        m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/([^/]+)/(.+)", url)
+        if m:
+            owner, repo, branch, path = m.groups()
+            candidates.append(f"https://cdn.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}")
+
+        success = False
+        for target in candidates:
+            for attempt in range(1, 4):
+                try:
+                    resp = requests.get(target, headers=req_headers, timeout=30)
+                    print(f"外部源请求 [{attempt}/3]: HTTP {resp.status_code} | {target}")
+                    if resp.status_code in (429, 500, 502, 503, 504):
+                        time.sleep(3 * attempt)
+                        continue
+                    resp.raise_for_status()
+                    data = resp.json()
+
+                    if isinstance(data, dict):
+                        apps = data.get("apps", [])
+                    elif isinstance(data, list):
+                        apps = data
+                    else:
+                        apps = []
+
+                    if isinstance(apps, list) and apps:
+                        print(f"已从外部源拉取 {len(apps)} 款应用: {target}")
+                        extra_apps.extend(apps)
+                        success = True
+                        break
+                except Exception as e:
+                    print(f"[重试提示] 第 {attempt} 次拉取失败 ({target}): {e}")
+                    time.sleep(3 * attempt)
+            if success:
+                break
+
+        if not success:
+            print(f"[警告] 所有地址均拉取失败: {url}")
+
     return extra_apps
 
 
 def merge_and_deduplicate(extra_apps: list[dict], hiwiki_apps: list[dict]) -> list[dict]:
-    """合并外部源与 hiwiki 源，优先保留外部源（真实 Bundle ID 更完整）"""
+    """合并外部源与 hiwiki 源，优先保留外部源；仅按真实 bundleID 和 GitHub 仓库去重避免误杀"""
     merged = []
     seen_bundles = set()
     seen_gh_keys = set()
-    seen_names = set()
     dup_count = 0
 
     def try_add(app: dict, source_label: str):
@@ -174,13 +205,11 @@ def merge_and_deduplicate(extra_apps: list[dict], hiwiki_apps: list[dict]) -> li
             return
 
         bundle_id = str(app.get("bundleIdentifier", "")).strip().lower()
-        name_key = normalize_name(app.get("name", ""))
         gh_key = extract_gh_repo_key(app)
 
         is_dup = (
             (bundle_id and bundle_id in seen_bundles)
             or (gh_key and gh_key in seen_gh_keys)
-            or (name_key and name_key in seen_names)
         )
         if is_dup:
             dup_count += 1
@@ -191,16 +220,12 @@ def merge_and_deduplicate(extra_apps: list[dict], hiwiki_apps: list[dict]) -> li
             seen_bundles.add(bundle_id)
         if gh_key:
             seen_gh_keys.add(gh_key)
-        if name_key:
-            seen_names.add(name_key)
 
         merged.append(app)
 
-    # 先放外部源（ryP0-repository），确保保留其真实 bundleIdentifier 和图标
     for app in extra_apps:
         try_add(app, "ryP0")
 
-    # 再合入 hiwiki 抓取的应用，自动跳过重复项
     for app in hiwiki_apps:
         try_add(app, "hiwiki")
 
