@@ -11,6 +11,10 @@ TARGET_URL = "https://git.hiwiki.org/zh-CN/platform/ios"
 EXTRA_SOURCE_URLS = [
     "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
 ]
+# 额外手动指定的 GitHub 仓库（每次自动抓取最新含 .ipa 的 Release）
+EXTRA_GITHUB_REPOS = [
+    {"owner": "oilycn", "repo": "Gnoix", "desc": "来自 oilycn/Gnoix GitHub Releases 的最新版本"},
+]
 OUTPUT_FILE = "YomeShoko_source.json"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
@@ -96,6 +100,8 @@ def fetch_latest_ipa_release(owner: str, repo: str, fallback_desc: str = "") -> 
         return None, "无任何 Release"
 
     for data in releases:
+        if data.get("draft"):
+            continue
         assets = data.get("assets", [])
         ipa_asset = next((a for a in assets if a.get("name", "").lower().endswith(".ipa")), None)
         if ipa_asset:
@@ -192,8 +198,8 @@ def fetch_extra_sources(urls: list[str]) -> list[dict]:
     return extra_apps
 
 
-def merge_and_deduplicate(extra_apps: list[dict], hiwiki_apps: list[dict]) -> list[dict]:
-    """合并外部源与 hiwiki 源，优先保留外部源；仅按真实 bundleID 和 GitHub 仓库去重避免误杀"""
+def merge_and_deduplicate(extra_apps: list[dict], custom_apps: list[dict], hiwiki_apps: list[dict]) -> list[dict]:
+    """合并外部源、自定义仓库与 hiwiki 源，优先保留外部源；仅按真实 bundleID 和 GitHub 仓库去重避免误杀"""
     merged = []
     seen_bundles = set()
     seen_gh_keys = set()
@@ -226,10 +232,16 @@ def merge_and_deduplicate(extra_apps: list[dict], hiwiki_apps: list[dict]) -> li
     for app in extra_apps:
         try_add(app, "ryP0")
 
+    for app in custom_apps:
+        try_add(app, "custom")
+
     for app in hiwiki_apps:
         try_add(app, "hiwiki")
 
-    print(f"合并去重完成：外部源 {len(extra_apps)} 款 + hiwiki {len(hiwiki_apps)} 款 -> 共去重 {dup_count} 款，最终保留 {len(merged)} 款")
+    print(
+        f"合并去重完成：外部源 {len(extra_apps)} 款 + 自定义仓库 {len(custom_apps)} 款 + hiwiki {len(hiwiki_apps)} 款 "
+        f"-> 共去重 {dup_count} 款，最终保留 {len(merged)} 款"
+    )
     return merged
 
 
@@ -237,7 +249,17 @@ def main():
     # 1. 拉取外部源（Sami-Wali/ryP0-repository）
     extra_apps = fetch_extra_sources(EXTRA_SOURCE_URLS)
 
-    # 2. 抓取 hiwiki 列表页数据
+    # 2. 抓取额外手动指定的 GitHub 仓库（如 oilycn/Gnoix 最新 Release）
+    custom_apps = []
+    for item in EXTRA_GITHUB_REPOS:
+        app_entry, status = fetch_latest_ipa_release(item["owner"], item["repo"], item.get("desc", ""))
+        if app_entry:
+            custom_apps.append(app_entry)
+            print(f"[自定义仓库成功] {item['owner']}/{item['repo']} -> {app_entry['versions'][0]['version']}")
+        else:
+            print(f"[自定义仓库跳过] {item['owner']}/{item['repo']} ({status})")
+
+    # 3. 抓取 hiwiki 列表页数据
     hiwiki_apps = []
     print(f"正在捕获列表页数据: {TARGET_URL}")
     payload_text = fetch_ios_payload()
@@ -254,16 +276,16 @@ def main():
             else:
                 print(f"[{idx}/{len(repos)}] [跳过] {item['owner']}/{item['repo']} ({status})")
     else:
-        print("[警告] 未能捕获到 _payload.json，本次仅保留外部源内容")
+        print("[警告] 未能捕获到 _payload.json，本次仅保留外部源和自定义仓库内容")
 
-    # 3. 合并并去重
-    apps = merge_and_deduplicate(extra_apps, hiwiki_apps)
+    # 4. 合并并去重
+    apps = merge_and_deduplicate(extra_apps, custom_apps, hiwiki_apps)
 
     repo_slug = os.environ.get("GITHUB_REPOSITORY", "YomeShoko/ipa-Collection")
     source_data = {
         "name": "YomeShoko ipa-Collection",
         "identifier": "org.hiwiki.ios.sidestore",
-        "subtitle": f"自动合并 hiwiki 与 ryP0 源（去重后共 {len(apps)} 款应用）",
+        "subtitle": f"自动合并 hiwiki、ryP0 与 Gnoix（去重后共 {len(apps)} 款应用）",
         "sourceURL": f"https://raw.githubusercontent.com/{repo_slug}/main/{OUTPUT_FILE}",
         "website": TARGET_URL,
         "tintColor": "#007AFF",
