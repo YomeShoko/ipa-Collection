@@ -1,0 +1,2833 @@
+{
+  "name": "GGitHub Store (Merged)",
+  "identifier": "org.hiwiki.ios.sidestore",
+  "subtitle": "自动合并 hiwiki 与 ryP0 源（去重后共 166 款应用）",
+  "sourceURL": "https://raw.githubusercontent.com/YomeShoko/GitHub-ipa-Store/main/source.json",
+  "website": "https://git.hiwiki.org/zh-CN/platform/ios",
+  "tintColor": "#007AFF",
+  "apps": [
+    {
+      "name": "VoiceStudio",
+      "bundleIdentifier": "com.hiwiki.debpalash.voicestudio",
+      "developerName": "debpalash",
+      "localizedDescription": "一款完全本地运行的开源AI语音工作室，支持语音克隆、语音设计、视频配音、听写、转录和有声书创作，支持646种语言，是ElevenLabs的开源替代品。",
+      "iconURL": "https://github.com/debpalash.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.6.3",
+          "date": "2026-12-24T11:13:28Z",
+          "localizedDescription": "Release v0.6.3",
+          "downloadURL": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.3/VoiceStudio-0.6.3-ios-unsigned.ipa",
+          "size": 28700665
+        }
+      ]
+    },
+    {
+      "name": "airi",
+      "bundleIdentifier": "com.hiwiki.moeru-ai.airi",
+      "developerName": "moeru-ai",
+      "localizedDescription": "一个自托管的AI虚拟伴侣/数字生命项目，支持实时语音聊天，可玩Minecraft和Factorio，可在Web、macOS和Windows上运行。",
+      "iconURL": "https://github.com/moeru-ai.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.17.1",
+          "date": "2026-12-24T07:28:20Z",
+          "localizedDescription": "Release v0.17.1",
+          "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.17.1/AIRI-0.17.1_.42.-ios.ipa",
+          "size": 188095974
+        }
+      ]
+    },
+    {
+      "name": "spotube",
+      "bundleIdentifier": "com.hiwiki.team-spotube.spotube",
+      "developerName": "team-spotube",
+      "localizedDescription": "一个开源、跨平台的音乐流媒体应用，支持插件扩展，可自由获取和播放音乐。",
+      "iconURL": "https://github.com/team-spotube.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "6.3.0",
+          "date": "2026-12-25T16:44:32Z",
+          "localizedDescription": "Release v6.3.0",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+          "size": 49096748
+        }
+      ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.hiwiki.predidit.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "一款基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕和实时超分辨率（Anime4K），支持多平台（Android、Windows、macOS、Linux、iOS、鸿蒙）。",
+      "iconURL": "https://github.com/Predidit.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-21T12:39:03Z",
+          "localizedDescription": "Release 2.5.1",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544
+        }
+      ]
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.hiwiki.utmapp.utm",
+      "developerName": "utmapp",
+      "localizedDescription": "一个基于QEMU的完整系统模拟器和虚拟机主机，可在iOS和macOS上运行Windows、Linux等操作系统。",
+      "iconURL": "https://github.com/utmapp.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "5.0.9-2",
+          "date": "2026-11-18T09:03:04Z",
+          "localizedDescription": "Release v5.0.9-2",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+          "size": 150730267
+        }
+      ]
+    },
+    {
+      "name": "hiddify-app",
+      "bundleIdentifier": "com.hiwiki.hiddify.hiddify-app",
+      "developerName": "hiddify",
+      "localizedDescription": "一款基于Sing-box的多平台自动代理客户端，支持Vless、Vmess、Reality、TUIC、Hysteria、WireGuard、SSH等多种协议。",
+      "iconURL": "https://github.com/hiddify.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "6.2.1",
+          "date": "2026-12-23T00:00:49Z",
+          "localizedDescription": "Release v6.2.1",
+          "downloadURL": "https://github.com/hiddify/hiddify-app/releases/download/v6.2.1/Hiddify-iOS.ipa",
+          "size": 136951739
+        }
+      ]
+    },
+    {
+      "name": "gopeed",
+      "bundleIdentifier": "com.hiwiki.gopeedlab.gopeed",
+      "developerName": "GopeedLab",
+      "localizedDescription": "Gopeed 是 Go 内核配 Flutter 界面的下载管理器，支持 HTTP、BitTorrent、磁力、HLS、FTP 与 ed2k。",
+      "iconURL": "https://github.com/GopeedLab.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-11-25T23:38:28Z",
+          "localizedDescription": "Release v2.0.0",
+          "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+          "size": 41142054
+        }
+      ]
+    },
+    {
+      "name": "Hentai-Park",
+      "bundleIdentifier": "com.hiwiki.twobirdsfly.hentai-park",
+      "developerName": "twobirdsfly",
+      "localizedDescription": "HentaiPark 是一款 Android 多站成人内容聚合客户端，把漫画、图集、视频、小说与游戏资源聚到一个应用里，支持多站聚合搜索、排行榜、离线下载与书架追更，内容全部来自第三方站点，仅限成年人使用。",
+      "iconURL": "https://github.com/twobirdsfly.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.18.2",
+          "date": "2026-12-24T18:46:48Z",
+          "localizedDescription": "Release v0.18.2",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
+          "size": 21253773
+        }
+      ]
+    },
+    {
+      "name": "animeko",
+      "bundleIdentifier": "com.hiwiki.open-ani.animeko",
+      "developerName": "open-ani",
+      "localizedDescription": "一款集找番、追番、看番于一体的一站式弹幕追番平台，支持Bangumi云收藏同步、离线缓存、BitTorrent和弹幕云过滤，基于Kotlin/Compose Multiplatform构建。",
+      "iconURL": "https://github.com/open-ani.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "6.5.0-beta01",
+          "date": "2026-12-23T11:06:49Z",
+          "localizedDescription": "Release v6.5.0-beta01",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0-beta01/ani-6.5.0-beta01.ipa",
+          "size": 48482842
+        }
+      ]
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.hiwiki.bggrgjqaubcoe.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "一个使用Flutter开发的跨平台B站第三方客户端，支持Android、iOS、Pad、Windows和Linux。",
+      "iconURL": "https://github.com/bggRGjQaUbCoE.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T08:11:53Z",
+          "localizedDescription": "Release 2.2.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.hiwiki.livecontainer.livecontainer",
+      "developerName": "LiveContainer",
+      "localizedDescription": "LiveContainer 是让 iOS 应用不安装也能运行的启动器（Swift，14368 stars，AGPL-3.0）：只用一个应用与一个 App ID 装下大量应用，支持多版本并存与 JIT 跳过签名。",
+      "iconURL": "https://github.com/LiveContainer.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-18T16:08:57Z",
+          "localizedDescription": "Release nightly",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22029601
+        }
+      ]
+    },
+    {
+      "name": "SimpMusic",
+      "bundleIdentifier": "com.hiwiki.maxrave-dev.simpmusic",
+      "developerName": "maxrave-dev",
+      "localizedDescription": "一款使用 YouTube Music 作为后端的跨平台音乐应用，支持 Android 和桌面，无广告。",
+      "iconURL": "https://github.com/maxrave-dev.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-12-19T06:24:45Z",
+          "localizedDescription": "Release v2.9.0",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "size": 34695327
+        }
+      ]
+    },
+    {
+      "name": "crossdesk",
+      "bundleIdentifier": "com.hiwiki.kunkundi.crossdesk",
+      "developerName": "kunkundi",
+      "localizedDescription": "CrossDesk 是轻量级跨平台远程桌面软件，Windows、Linux、macOS 之间可互控，并支持用浏览器 Web 客户端直接接入被控设备。",
+      "iconURL": "https://github.com/kunkundi.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.7.13-4-20261221",
+          "date": "2026-12-20T21:41:59Z",
+          "localizedDescription": "Release v1.7.13-4-20261221",
+          "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-4-20261221/crossdesk-ios-arm64-unsigned-v1.7.13-4-20261221.ipa",
+          "size": 10695916
+        }
+      ]
+    },
+    {
+      "name": "AniCh",
+      "bundleIdentifier": "com.hiwiki.sle2p.anich",
+      "developerName": "Sle2p",
+      "localizedDescription": "AniCh 是支持超分辨率的在线动漫弹幕应用，Flutter 构建的多平台客户端，聚合多个番剧源与弹幕源，提供搜索、倍速、追番管理与离线缓存。",
+      "iconURL": "https://github.com/Sle2p.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "localizedDescription": "Release 1.5.32",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581
+        }
+      ]
+    },
+    {
+      "name": "ServerBox",
+      "bundleIdentifier": "com.hiwiki.lollipopkit.serverbox",
+      "developerName": "lollipopkit",
+      "localizedDescription": "一款跨平台服务器状态监控与管理工具，提供CPU、传感器、GPU等状态图表，支持SSH终端、SFTP、Docker管理和进程监控。",
+      "iconURL": "https://github.com/lollipopkit.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.2209",
+          "date": "2026-12-24T06:39:16Z",
+          "localizedDescription": "Release v1.0.2209",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_NoSign.ipa",
+          "size": 75423945
+        }
+      ]
+    },
+    {
+      "name": "GeoLibre",
+      "bundleIdentifier": "com.hiwiki.opengeos.geolibre",
+      "developerName": "opengeos",
+      "localizedDescription": "一款轻量级云原生GIS平台，可在浏览器、桌面、移动设备和Jupyter笔记本中可视化、探索和分析地理空间数据。",
+      "iconURL": "https://github.com/opengeos.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.15.0",
+          "date": "2026-12-21T07:34:59Z",
+          "localizedDescription": "Release v3.15.0",
+          "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.15.0/GeoLibre_3.15.0_ios_app-store.ipa",
+          "size": 54543770
+        }
+      ]
+    },
+    {
+      "name": "Telegram-iOS",
+      "bundleIdentifier": "com.hiwiki.telegrammessenger.telegram-ios",
+      "developerName": "TelegramMessenger",
+      "localizedDescription": "Telegram 官方 iOS 客户端开源版本，提供完整的 Telegram 通讯功能，支持端到端加密、群组聊天、语音通话等，供开发者编译自定义版本使用。",
+      "iconURL": "https://github.com/TelegramMessenger.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "build-26855",
+          "date": "2023-09-13T15:36:17Z",
+          "localizedDescription": "Release build-26855",
+          "downloadURL": "https://github.com/TelegramMessenger/Telegram-iOS/releases/download/build-26855/Telegram.ipa",
+          "size": 81788822
+        }
+      ]
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hiwiki.zxsos.hghubx",
+      "developerName": "zxsos",
+      "localizedDescription": "HGhubX 是一款用 Rust 与 Tauri 2 编写的跨平台第三方短剧客户端，提供沉浸式竖屏播放、iOS 圆角与玻璃材质，覆盖桌面与移动五端。",
+      "iconURL": "https://github.com/zxsos.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.9.3",
+          "date": "2026-12-23T01:06:10Z",
+          "localizedDescription": "Release v3.9.3",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "size": 8208212
+        }
+      ]
+    },
+    {
+      "name": "Dopamine",
+      "bundleIdentifier": "com.hiwiki.opa334.dopamine",
+      "developerName": "opa334",
+      "localizedDescription": "一款为iOS 15.0至18.7.1及26.0-26.0.1设备设计的无根、半不完美越狱工具，支持arm64e和arm64架构。",
+      "iconURL": "https://github.com/opa334.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.0.13",
+          "date": "2026-11-03T16:28:05Z",
+          "localizedDescription": "Release 3.0.13",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa",
+          "size": 55422988
+        }
+      ]
+    },
+    {
+      "name": "OpenMinis",
+      "bundleIdentifier": "com.hiwiki.openminis.openminis",
+      "developerName": "OpenMinis",
+      "localizedDescription": "OpenMinis 是一款跨平台的端侧 AI 代理应用，将 Claude、GPT、Gemini 等领先模型带入原生移动体验，并在设备上提供完整的 Linux Shell、浏览器自动化、可扩展技能、持久记忆和深度系统集成，完全免费且开源。",
+      "iconURL": "https://github.com/OpenMinis.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "ios-v1.17-beta-build30",
+          "date": "2026-12-24T16:53:41Z",
+          "localizedDescription": "Release ios-v1.17-beta-build30",
+          "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-basic-jit.ipa",
+          "size": 169334443
+        }
+      ]
+    },
+    {
+      "name": "FluxDown",
+      "bundleIdentifier": "com.hiwiki.zerx-lab.fluxdown",
+      "developerName": "zerx-lab",
+      "localizedDescription": "一个由Rust驱动的多协议下载管理器，支持HTTP/FTP/BitTorrent/磁力链接及HLS/DASH流媒体，提供智能多线程加速和浏览器集成。",
+      "iconURL": "https://github.com/zerx-lab.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.6.15-rc.1",
+          "date": "2026-12-19T07:58:28Z",
+          "localizedDescription": "Release v0.6.15-rc.1",
+          "downloadURL": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.15-rc.1/FluxDown-0.6.15-rc.1-ios-sideload-unsigned.ipa",
+          "size": 37015445
+        }
+      ]
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "com.hiwiki.margbug01.mydouyin",
+      "developerName": "margbug01",
+      "localizedDescription": "MyDouyin 是 Go 写的原生桌面客户端，在 macOS 与 Windows 上把抖音、红果短剧与 TikTok 放进同一窗口，不用模拟器。",
+      "iconURL": "https://github.com/margbug01.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "mobile-v0.4.18",
+          "date": "2026-12-25T16:29:46Z",
+          "localizedDescription": "Release mobile-v0.4.18",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
+          "size": 18365630
+        }
+      ]
+    },
+    {
+      "name": "Bangumi",
+      "bundleIdentifier": "com.hiwiki.czy0729.bangumi",
+      "developerName": "czy0729",
+      "localizedDescription": "Bangumi 是一个基于 React Native 开发的 bgm.tv 第三方客户端，适配 iOS 与 Android，用于管理追番进度、发现和讨论 ACG 番组。",
+      "iconURL": "https://github.com/czy0729.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "8.42.4",
+          "date": "2026-12-02T13:24:49Z",
+          "localizedDescription": "Release 8.42.4",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+          "size": 30154735
+        }
+      ]
+    },
+    {
+      "name": "maka",
+      "bundleIdentifier": "com.hiwiki.apache.maka",
+      "developerName": "apache",
+      "localizedDescription": "一个Apache孵化器项目，提供本地优先的AI代理工作区，记录模型消息、工具调用和权限决策，支持桌面、终端和评估三种界面。",
+      "iconURL": "https://github.com/apache.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "nightly-previous",
+          "date": "2026-12-25T17:05:01Z",
+          "localizedDescription": "Release nightly-previous",
+          "downloadURL": "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa",
+          "size": 29331576
+        }
+      ]
+    },
+    {
+      "name": "biliup",
+      "bundleIdentifier": "com.hiwiki.biliup.biliup",
+      "developerName": "biliup",
+      "localizedDescription": "Biliup 是一款自动直播录制、投稿、Twitch/YouTube 频道搬运工具，内置 19 个直播平台解析，支持命令行投稿 B 站、视频下载、边录边传 0 落盘，提供可视化 WebUI 界面和多主播 24×7 无人值守运行。",
+      "iconURL": "https://github.com/biliup.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-21T04:17:29Z",
+          "localizedDescription": "Release v1.5.1",
+          "downloadURL": "https://github.com/biliup/biliup/releases/download/v1.5.1/biliup-ios-unsigned.ipa",
+          "size": 41129544
+        }
+      ]
+    },
+    {
+      "name": "feather",
+      "bundleIdentifier": "com.hiwiki.claration.feather",
+      "developerName": "claration",
+      "localizedDescription": "一款免费的iOS/iPadOS设备端应用管理器/安装器，使用Apple开发者计划证书，支持签名和安装应用。",
+      "iconURL": "https://github.com/claration.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "localizedDescription": "Release v2.10.1",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944
+        }
+      ]
+    },
+    {
+      "name": "NeriPlayer",
+      "bundleIdentifier": "com.hiwiki.cwuom.neriplayer",
+      "developerName": "cwuom",
+      "localizedDescription": "一款基于Jetpack Compose + Media3的原生Android音频播放器，整合网易云音乐、Bilibili和YouTube Music的在线内容，支持本地播放、下载、缓存和自建同步。",
+      "iconURL": "https://github.com/cwuom.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "nightly-7c213f716b0857a88dfd1499a1879d56e88f6e61",
+          "date": "2026-12-25T15:28:13Z",
+          "localizedDescription": "Release nightly-7c213f716b0857a88dfd1499a1879d56e88f6e61",
+          "downloadURL": "https://github.com/cwuom/NeriPlayer/releases/download/nightly-7c213f716b0857a88dfd1499a1879d56e88f6e61/NeriPlayer-iOS-preview-7c213f716.12252202.ipa",
+          "size": 18195360
+        }
+      ]
+    },
+    {
+      "name": "saber",
+      "bundleIdentifier": "com.hiwiki.saber-notes.saber",
+      "developerName": "saber-notes",
+      "localizedDescription": "一款专为手写设计的跨平台开源笔记应用，支持暗色模式反转、双重密码保护和端到端加密同步。",
+      "iconURL": "https://github.com/saber-notes.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.38.0",
+          "date": "2026-11-21T20:26:35Z",
+          "localizedDescription": "Release v1.38.0",
+          "downloadURL": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.ipa",
+          "size": 41255445
+        }
+      ]
+    },
+    {
+      "name": "kelivo",
+      "bundleIdentifier": "com.hiwiki.chevey339.kelivo",
+      "developerName": "Chevey339",
+      "localizedDescription": "一个使用Flutter构建的跨平台LLM聊天客户端，支持移动端（Android/iOS/鸿蒙）和桌面端（Windows/macOS/Linux）。",
+      "iconURL": "https://github.com/Chevey339.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.10",
+          "date": "2026-12-14T04:08:41Z",
+          "localizedDescription": "Release v1.3.10",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
+          "size": 55740946
+        }
+      ]
+    },
+    {
+      "name": "plezy",
+      "bundleIdentifier": "com.hiwiki.edde746.plezy",
+      "developerName": "edde746",
+      "localizedDescription": "一个使用Flutter构建的现代跨平台Plex、Jellyfin和Emby客户端，适用于桌面、移动和电视。",
+      "iconURL": "https://github.com/edde746.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.0.0-beta.13",
+          "date": "2026-12-24T07:28:30Z",
+          "localizedDescription": "Release 3.0.0-beta.13",
+          "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.13/plezy-ios.ipa",
+          "size": 70442189
+        }
+      ]
+    },
+    {
+      "name": "pure_live",
+      "bundleIdentifier": "com.hiwiki.liuchuancong.pure_live",
+      "developerName": "liuchuancong",
+      "localizedDescription": "纯粹直播（Pure Live）是一款基于 Flutter 构建的开源第三方多平台直播聚合播放器，支持哔哩哔哩、虎牙、斗鱼、快手、抖音、网易CC、YY直播、Twitch、SOOP等平台及自定义源，覆盖 Android、Android TV、Windows、Linux、macOS 和 iOS 等平台。",
+      "iconURL": "https://github.com/liuchuancong.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.1.19",
+          "date": "2026-10-10T04:32:55Z",
+          "localizedDescription": "Release v3.1.19",
+          "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+          "size": 66858114
+        }
+      ]
+    },
+    {
+      "name": "Fanqie-novel-Downloader",
+      "bundleIdentifier": "com.hiwiki.pof-l.fanqie-novel-downloader",
+      "developerName": "POf-L",
+      "localizedDescription": "番茄小说下载器是一款基于 Rust 与 Tauri v2 的跨平台小说工具，提供搜索、在线阅读、书架管理与 TXT、EPUB 下载，桌面端与移动端共用同一套前后端。",
+      "iconURL": "https://github.com/POf-L.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "unsigned-v2026.12.25-902-r970",
+          "date": "2026-12-25T09:28:17Z",
+          "localizedDescription": "Release unsigned-v2026.12.25-902-r970",
+          "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.25-902-r970/FanqieNovelDownloader-2026.12.25-902-Fanqie.Novel.Downloader.ipa",
+          "size": 9024931
+        }
+      ]
+    },
+    {
+      "name": "Kernarium",
+      "bundleIdentifier": "com.hiwiki.imxieyi.kernarium",
+      "developerName": "imxieyi",
+      "localizedDescription": "Kernarium 在 iOS 上以 User-mode Linux 原生运行真实 Linux 内核，可跑 Docker、Linux 桌面与完整 Android 系统，并附带 Android 模拟器 Andarium。",
+      "iconURL": "https://github.com/imxieyi.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "andarium-1.4",
+          "date": "2026-12-25T17:17:42Z",
+          "localizedDescription": "Release andarium-1.4",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509
+        }
+      ]
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.hiwiki.willfaust.madeira",
+      "developerName": "willfaust",
+      "localizedDescription": "Madeira 让 iPhone 免越狱运行 Windows x86-64 游戏：游戏原样运行在单个 iOS 应用内，由 FEX-Emu 做指令转译、Wine 提供 Windows 环境、DXMT 与自研 madeira-d3d12 把 Direct3D 渲染到 Metal。",
+      "iconURL": "https://github.com/willfaust.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.3.6",
+          "date": "2026-12-24T23:35:44Z",
+          "localizedDescription": "Release v0.3.6",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915
+        }
+      ]
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.hiwiki.breeze-project-org.breeze",
+      "developerName": "breeze-project-org",
+      "localizedDescription": "一款使用Flutter构建的跨平台漫画阅读器，通过插件系统支持哔咔、禁漫、ehentai、nhentai、拷贝漫画、绅士漫画等十余种漫画源，现已提供Android、Windows、Linux平台版本。",
+      "iconURL": "https://github.com/breeze-project-org.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-12-23T10:23:15Z",
+          "localizedDescription": "Release v3.1.5",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872
+        }
+      ]
+    },
+    {
+      "name": "OpenUU",
+      "bundleIdentifier": "com.hiwiki.onekb.openuu",
+      "developerName": "onekb",
+      "localizedDescription": "OpenUU 是 macOS 上把单个远程桌面应用窗口拖到本机桌面的工具：Rust + FFI 监听 CGWindow 变化，自动跟踪窗口标题与 App 名称生成动态窗口映射，一条命令启动映射后的本地窗口，MIT 开源。",
+      "iconURL": "https://github.com/onekb.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.13.0",
+          "date": "2026-12-25T10:19:14Z",
+          "localizedDescription": "Release v0.13.0",
+          "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
+          "size": 13211631
+        }
+      ]
+    },
+    {
+      "name": "PojavLauncher_iOS",
+      "bundleIdentifier": "com.hiwiki.pojavlauncherteam.pojavlauncher_ios",
+      "developerName": "PojavLauncherTeam",
+      "localizedDescription": "一个为iOS和iPadOS设备打造的Minecraft: Java Edition启动器，基于Boardwalk项目。",
+      "iconURL": "https://github.com/PojavLauncherTeam.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2023-05-06T20:56:25Z",
+          "localizedDescription": "Release v2.2",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+          "size": 108175347
+        }
+      ]
+    },
+    {
+      "name": "Cinetry",
+      "bundleIdentifier": "com.hiwiki.gstory0404.cinetry",
+      "developerName": "gstory0404",
+      "localizedDescription": "Cinetry 是一款跨平台多媒体播放器客户端，整合用户自行添加的媒体服务器（Jellyfin、Emby、CMS、IPTV、WebDAV、Alist、Openlist、Subsonic、Navidrome、GD音乐台、audiobookshelf、飞牛影视等），支持服务器一键切换和多服务器数据聚合搜索，纯本地客户端，不扫库、不收集任何数据。",
+      "iconURL": "https://github.com/gstory0404.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25T10:12:56Z",
+          "localizedDescription": "Release 1.0.0",
+          "downloadURL": "https://github.com/gstory0404/Cinetry/releases/download/1.0.0/Cinetry_1.0.0%2B55_ios.ipa",
+          "size": 32690681
+        }
+      ]
+    },
+    {
+      "name": "BeeCount",
+      "bundleIdentifier": "com.hiwiki.tnt-likely.beecount",
+      "developerName": "TNT-Likely",
+      "localizedDescription": "一款本地优先的跨平台开源记账应用，支持自建云端/iCloud/WebDAV/S3同步，提供AI智能记账（对话/OCR/语音/截图）、零广告零追踪。",
+      "iconURL": "https://github.com/TNT-Likely.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "date": "2026-12-20T11:03:37Z",
+          "localizedDescription": "Release 4.2.0",
+          "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.2.0/beecount-4.2.0-unsigned.ipa",
+          "size": 24971079
+        }
+      ]
+    },
+    {
+      "name": "bilimiao2",
+      "bundleIdentifier": "com.hiwiki.10miaomiao.bilimiao2",
+      "developerName": "10miaomiao",
+      "localizedDescription": "一款基于安卓原生技术开发的第三方哔哩哔哩客户端，最初为查看各分区热门视频的时光机工具，后发展为功能完善的 B 站第三方 App，支持手表使用。",
+      "iconURL": "https://github.com/10miaomiao.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.5.5",
+          "date": "2026-12-24T17:45:56Z",
+          "localizedDescription": "Release 2.5.5",
+          "downloadURL": "https://github.com/10miaomiao/bilimiao2/releases/download/2.5.5/bilimiao-ios-2.5.5-alpha.ipa",
+          "size": 29745473
+        }
+      ]
+    },
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.hiwiki.leviidev.husk",
+      "developerName": "Leviidev",
+      "localizedDescription": "Husk 让 iPhone 原生或模拟方式运行 Android 应用与游戏：APK 导入即可全屏启动，翻译层让 64 位安卓代码直跑苹果芯片，跑不了的再由 QEMU 内的完整 LineageOS 兜底。",
+      "iconURL": "https://github.com/Leviidev.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-11-05T03:33:53Z",
+          "localizedDescription": "Release 3.4",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+          "size": 142303569
+        }
+      ]
+    },
+    {
+      "name": "Venera-Next",
+      "bundleIdentifier": "com.hiwiki.cyrilpeng.venera-next",
+      "developerName": "CyrilPeng",
+      "localizedDescription": "一款基于Flutter的跨平台漫画阅读器，支持本地漫画、WebDAV漫画源和第三方网络漫画源，覆盖Android、iOS、Windows、Linux和macOS。",
+      "iconURL": "https://github.com/CyrilPeng.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.21.0",
+          "date": "2026-12-22T12:14:47Z",
+          "localizedDescription": "Release v1.21.0",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+          "size": 22276471
+        }
+      ]
+    },
+    {
+      "name": "poki",
+      "bundleIdentifier": "com.hiwiki.josssphzhou.poki",
+      "developerName": "JosssphZhou",
+      "localizedDescription": "Poki 是住在 iPhone 里的开源 agent（Swift，AGPL-3.0，1579 stars）：像你一样看屏幕、点按钮、打字，替你在 App 里完成任务，官网 poki.bot 提供安装说明。",
+      "iconURL": "https://github.com/JosssphZhou.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "ios-prealpha-latest",
+          "date": "2026-11-08T13:40:16Z",
+          "localizedDescription": "Release ios-prealpha-latest",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.7-3210.ipa",
+          "size": 156131657
+        }
+      ]
+    },
+    {
+      "name": "audiobookshelf-app",
+      "bundleIdentifier": "com.hiwiki.advplyr.audiobookshelf-app",
+      "developerName": "advplyr",
+      "localizedDescription": "Audiobookshelf App 是自托管有声书与播客服务器 Audiobookshelf 的官方移动客户端，基于 Nuxt 与 Capacitor 构建并同时支持 Android 与 iOS，用于在线收听、进度同步与离线管理自己的有声书库。",
+      "iconURL": "https://github.com/advplyr.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.14.2-beta",
+          "date": "2026-09-27T22:52:34Z",
+          "localizedDescription": "Release v0.14.2-beta",
+          "downloadURL": "https://github.com/advplyr/audiobookshelf-app/releases/download/v0.14.2-beta/Audiobookshelf.ipa",
+          "size": 9305678
+        }
+      ]
+    },
+    {
+      "name": "TauriTavern",
+      "bundleIdentifier": "com.hiwiki.darkatse.tauritavern",
+      "developerName": "Darkatse",
+      "localizedDescription": "SillyTavern的跨平台原生版本，使用Tauri/Rust重写，支持桌面和移动端，开箱即用。",
+      "iconURL": "https://github.com/Darkatse.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "Canary",
+          "date": "2026-04-26T06:07:40Z",
+          "localizedDescription": "Release Canary",
+          "downloadURL": "https://github.com/Darkatse/TauriTavern/releases/download/Canary/TauriTavern-20261225-canary-ios-arm64.ipa",
+          "size": 63890724
+        }
+      ]
+    },
+    {
+      "name": "fluxdo",
+      "bundleIdentifier": "com.hiwiki.lingyan000.fluxdo",
+      "developerName": "Lingyan000",
+      "localizedDescription": "Linux.do社区的现代化第三方客户端，基于Flutter开发，支持Android、iOS、Windows、macOS和Linux。",
+      "iconURL": "https://github.com/Lingyan000.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.2.34-beta.0",
+          "date": "2026-12-15T11:09:49Z",
+          "localizedDescription": "Release v0.2.34-beta.0",
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.34-beta.0/fluxdo-unsigned.ipa",
+          "size": 52584500
+        }
+      ]
+    },
+    {
+      "name": "airhand",
+      "bundleIdentifier": "com.hiwiki.sqlpxc.airhand",
+      "developerName": "sqlpxc",
+      "localizedDescription": "Airhand 是用 Rust 写的低延迟远程桌面，画面走 GPU 硬编与 QUIC，最高 120 fps，覆盖桌面、移动端与浏览器。",
+      "iconURL": "https://github.com/sqlpxc.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.5.8",
+          "date": "2026-12-23T14:14:16Z",
+          "localizedDescription": "Release v0.5.8",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.5.8/Airhand_0.5.8_ios-unsigned.ipa",
+          "size": 7901032
+        }
+      ]
+    },
+    {
+      "name": "Selene",
+      "bundleIdentifier": "com.hiwiki.moontechlab.selene",
+      "developerName": "MoonTechLab",
+      "localizedDescription": "一款以 MoonTV v100 / Helios 为后端的跨平台影视播放客户端，基于 Flutter 构建，支持 Android、iOS、macOS 与 Windows，用于多源聚合搜索与在线观看电影、电视剧、动漫和综艺。",
+      "iconURL": "https://github.com/MoonTechLab.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.6.8",
+          "date": "2026-05-25T10:26:26Z",
+          "localizedDescription": "Release v1.6.8",
+          "downloadURL": "https://github.com/MoonTechLab/Selene/releases/download/v1.6.8/selene-1.6.8.ipa",
+          "size": 21844544
+        }
+      ]
+    },
+    {
+      "name": "conduit",
+      "bundleIdentifier": "com.hiwiki.cogwheel0.conduit",
+      "developerName": "cogwheel0",
+      "localizedDescription": "一款原生Flutter移动客户端，专为Open WebUI、自托管模型端点和AI代理设计，支持多种连接方式（Open WebUI、直接API、Apple端侧AI、Hermes代理），聊天数据优先存储在本地设备。",
+      "iconURL": "https://github.com/cogwheel0.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "4.3.5",
+          "date": "2026-12-21T18:14:59Z",
+          "localizedDescription": "Release v4.3.5",
+          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
+          "size": 59348952
+        }
+      ]
+    },
+    {
+      "name": "wenxi",
+      "bundleIdentifier": "com.hiwiki.z7786.wenxi",
+      "developerName": "z7786",
+      "localizedDescription": "文析助手（AsterLink）是跨 Android 与 Windows 的聚合网盘解析管理工具，聚合 17 家网盘与 GitHub 资源源，粘贴链接即可解析、下载或在线播放，登录账号后还能搜索、上传与整理文件。",
+      "iconURL": "https://github.com/z7786.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.6.0+260",
+          "date": "2026-12-05T09:08:01Z",
+          "localizedDescription": "Release v2.6.0+260",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
+          "size": 40347377
+        }
+      ]
+    },
+    {
+      "name": "MarcoMovie",
+      "bundleIdentifier": "com.hiwiki.pilipala9919.marcomovie",
+      "developerName": "Pilipala9919",
+      "localizedDescription": "Marco Movie 是 Android TV 遥控器友好播放器（还出 Android / Windows / macOS / iOS），各端独立版本号，纯工具不含影视资源。",
+      "iconURL": "https://github.com/Pilipala9919.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "ios-v0.9.3",
+          "date": "2026-12-25T17:22:55Z",
+          "localizedDescription": "Release ios-v0.9.3",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.3/MarcoMovie-0.9.3-ios-iphone-ipad-unsigned.ipa",
+          "size": 68079101
+        }
+      ]
+    },
+    {
+      "name": "novel-sound",
+      "bundleIdentifier": "com.hiwiki.ch6vip.novel-sound",
+      "developerName": "ch6vip",
+      "localizedDescription": "什锦铺（novel-sound）是一个内容聚合 Android 客户端（也有 Windows 桌面版），Flutter UI + 进程内 Rust 核心，小说/短剧/漫剧/听书/漫画一站式、无自建服务器、无需 root。1428 stars。GPL-3.0。",
+      "iconURL": "https://github.com/ch6vip.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "preview",
+          "date": "2026-12-24T14:31:03Z",
+          "localizedDescription": "Release preview",
+          "downloadURL": "https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-ios-v1.0.208-unsigned.ipa",
+          "size": 41205987
+        }
+      ]
+    },
+    {
+      "name": "cake_wallet",
+      "bundleIdentifier": "com.hiwiki.cake-tech.cake_wallet",
+      "developerName": "cake-tech",
+      "localizedDescription": "一款开源、非托管的多币种加密货币钱包，支持Monero、Bitcoin、Ethereum等，适用于Android、iOS、macOS和Linux。",
+      "iconURL": "https://github.com/cake-tech.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "6.7.0",
+          "date": "2026-12-16T04:19:26Z",
+          "localizedDescription": "Release v6.7.0",
+          "downloadURL": "https://github.com/cake-tech/cake_wallet/releases/download/v6.7.0/Cake_Wallet_v6.7.0.ipa",
+          "size": 182961643
+        }
+      ]
+    },
+    {
+      "name": "piko",
+      "bundleIdentifier": "com.hiwiki.nihildigit.piko",
+      "developerName": "NihilDigit",
+      "localizedDescription": "piko 是一款基于 Kotlin Multiplatform 构建的轻量级现代化 PikPak 网盘第三方客户端，支持 Android 与 Windows 桌面平台。",
+      "iconURL": "https://github.com/NihilDigit.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-21T18:39:59Z",
+          "localizedDescription": "Release v1.8.0",
+          "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa",
+          "size": 76612813
+        }
+      ]
+    },
+    {
+      "name": "NipaPlay-Reload",
+      "bundleIdentifier": "com.hiwiki.aimessoft.nipaplay-reload",
+      "developerName": "AimesSoft",
+      "localizedDescription": "NipaPlay-Reload 是一款基于 Flutter 与 Rust 的现代化跨平台本地视频播放器，覆盖桌面与移动多平台，支持弹幕、多字幕多音轨与新番查看，并可挂载 Emby、Jellyfin 媒体库。",
+      "iconURL": "https://github.com/AimesSoft.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.0.0-alpha.8",
+          "date": "2026-12-10T06:38:31Z",
+          "localizedDescription": "Release v2.0.0-alpha.8",
+          "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.8/NipaPlay-2.0.0-alpha.8-tvOS-arm64-sideload.ipa",
+          "size": 63339163
+        }
+      ]
+    },
+    {
+      "name": "halo-tv",
+      "bundleIdentifier": "com.hiwiki.null9797.halo-tv",
+      "developerName": "Null9797",
+      "localizedDescription": "HaloTV 是基于 Aerial 二次开发的电视桌面（Kotlin，2 stars，MIT，v3.3.5）：可调 Dock 大小、换在线静态壁纸，Standard 与 Lite 双版本按包名独立安装。",
+      "iconURL": "https://github.com/Null9797.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "5.3-halo",
+          "date": "2026-12-23T10:11:54Z",
+          "localizedDescription": "Release v5.3-halo",
+          "downloadURL": "https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-Mobile-Assistant-iOS-2.0-unsigned.ipa",
+          "size": 1279352
+        }
+      ]
+    },
+    {
+      "name": "haka_comic",
+      "bundleIdentifier": "com.hiwiki.raoxwup.haka_comic",
+      "developerName": "raoxwup",
+      "localizedDescription": "HaKa Comic 是哔咔漫画（PicACG / Bika / Pica）的第三方跨平台客户端，基于 Flutter 开发，支持 Android、iOS、macOS、Windows 与 Linux，清爽无广告。",
+      "iconURL": "https://github.com/raoxwup.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-12-07T08:11:32Z",
+          "localizedDescription": "Release 1.2.9",
+          "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/no-codesign-ios-v1.2.9.ipa",
+          "size": 12838828
+        }
+      ]
+    },
+    {
+      "name": "PandaTv",
+      "bundleIdentifier": "com.hiwiki.7788dev.pandatv",
+      "developerName": "7788dev",
+      "localizedDescription": "PandaTv 是覆盖 Windows、macOS、Linux、Android、iOS 与 Android TV 的免费影视客户端，用 27 条线路并发调度找片源，带全端多彩弹幕与 TVBox 自定义路线。",
+      "iconURL": "https://github.com/7788dev.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.19",
+          "date": "2026-12-24T22:41:46Z",
+          "localizedDescription": "Release v1.2.19",
+          "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.19/Panda-iOS-1.2.18-unsigned.ipa",
+          "size": 3842727
+        }
+      ]
+    },
+    {
+      "name": "coolapk-desktop",
+      "bundleIdentifier": "com.hiwiki.daimiaopeng.coolapk-desktop",
+      "developerName": "daimiaopeng",
+      "localizedDescription": "一款基于Tauri 2、Vue 3和Rust的非官方酷安桌面客户端，提供首页信息流、动态浏览、浏览历史、关注粉丝、搜索直达、收藏管理和私信聊天等功能。",
+      "iconURL": "https://github.com/daimiaopeng.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.35.0",
+          "date": "2026-10-15T03:53:20Z",
+          "localizedDescription": "Release v1.35.0",
+          "downloadURL": "https://github.com/daimiaopeng/coolapk-desktop/releases/download/v1.35.0/coolapk-v1.35.0-ios-arm64-unsigned.ipa",
+          "size": 8021392
+        }
+      ]
+    },
+    {
+      "name": "PiliNara",
+      "bundleIdentifier": "com.hiwiki.starfallan.pilinara",
+      "developerName": "Starfallan",
+      "localizedDescription": "PiliNara 是基于 PiliPlus 二次修改的哔哩哔哩第三方客户端，在保留上游全部功能的基础上做了大量自用优化，支持 Android、iOS、平板、Windows 与 Linux。",
+      "iconURL": "https://github.com/Starfallan.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-24T05:15:03Z",
+          "localizedDescription": "Release 2.2.2",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_ios_2.2.2%2B6344.ipa",
+          "size": 26864765
+        }
+      ]
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.hiwiki.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "localizedDescription": "AirBeep 是一款 iOS 实用工具，用于消除系统通话录音提示音：先备份原始提示音，再用等长静音替换录音开始与结束的提示音，随时可从备份一键恢复。",
+      "iconURL": "https://github.com/LinkPass888.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2026-12-15T01:37:36Z",
+          "localizedDescription": "Release v3.0.8",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "size": 255858
+        }
+      ]
+    },
+    {
+      "name": "ssts--Android",
+      "bundleIdentifier": "com.hiwiki.whykang.ssts--android",
+      "developerName": "whykang",
+      "localizedDescription": "随身听书是一款安卓与 iOS 的听书应用，把插件源、网盘、本地文件与电子书朗读汇到一个播放器，解决多来源有声内容分散的问题。",
+      "iconURL": "https://github.com/whykang.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "6.1",
+          "date": "2026-12-20T03:59:50Z",
+          "localizedDescription": "Release v6.1",
+          "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.1/ssts-ios-6.1-unsigned.ipa",
+          "size": 17141317
+        }
+      ]
+    },
+    {
+      "name": "BiliSail",
+      "bundleIdentifier": "com.hiwiki.ckopoer.bilisail",
+      "developerName": "CKopoer",
+      "localizedDescription": "BiliSail（哔帆）是一款基于 Flutter 的跨平台哔哩哔哩第三方客户端，覆盖 Windows、Android、macOS、iOS 与 Linux，用于浏览视频影视与直播、管理弹幕和离线下载。",
+      "iconURL": "https://github.com/CKopoer.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.4+2",
+          "date": "2026-12-25T13:40:45Z",
+          "localizedDescription": "Release v1.3.4+2",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B2/BiliSail-1.3.4%2B2-ios-arm64-unsigned.ipa",
+          "size": 49083695
+        }
+      ]
+    },
+    {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.hiwiki.ryanyuuki.anymex",
+      "developerName": "RyanYuuki",
+      "localizedDescription": "一个开源的多服务动漫/漫画进度追踪客户端，支持AniList、MyAnimeList和Simkl。",
+      "iconURL": "https://github.com/RyanYuuki.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "date": "2026-12-20T18:53:13Z",
+          "localizedDescription": "Release v3.2.3",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+          "size": 91007343
+        }
+      ]
+    },
+    {
+      "name": "Stapxs-QQ-Lite-2.0",
+      "bundleIdentifier": "com.hiwiki.stapxs.stapxs-qq-lite-2.0",
+      "developerName": "Stapxs",
+      "localizedDescription": "Stapxs QQ Lite 是一个兼容 OneBot 协议的非官方网页 QQ 客户端，基于 Vue 构建，提供 Web、桌面与移动端多种形态，支持消息、群文件与浅色深色主题。",
+      "iconURL": "https://github.com/Stapxs.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.5.2",
+          "date": "2026-10-13T08:49:45Z",
+          "localizedDescription": "Release v3.5.2",
+          "downloadURL": "https://github.com/Stapxs/Stapxs-QQ-Lite-2.0/releases/download/v3.5.2/Stapxs.QQ.Lite-3.5.2.ipa",
+          "size": 19014549
+        }
+      ]
+    },
+    {
+      "name": "ipadn",
+      "bundleIdentifier": "com.hiwiki.mengangs.ipadn",
+      "developerName": "mengangs",
+      "localizedDescription": "iPadn 让你在 iPhone 与 iPad 上搜索、下载并安装自己拥有的应用（Swift，861 stars，GPL-2.0）：覆盖 iPhone、iPad、Apple TV 与 Mac 应用，含历史版本与已下架应用。",
+      "iconURL": "https://github.com/mengangs.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "Release v2.3.5",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+          "size": 49971723
+        }
+      ]
+    },
+    {
+      "name": "c001apk",
+      "bundleIdentifier": "com.hiwiki.tg-twilight.c001apk",
+      "developerName": "TG-Twilight",
+      "localizedDescription": "c001apk 是轻量的简体中文非官方酷安客户端，基于 c001apk-flutter 继续维护，修复 API 与登录流程，重点支持 Android 与 Windows。",
+      "iconURL": "https://github.com/TG-Twilight.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.5.9-release",
+          "date": "2026-12-17T07:13:03Z",
+          "localizedDescription": "Release 1.5.9-release",
+          "downloadURL": "https://github.com/TG-Twilight/c001apk/releases/download/1.5.9-release/c001apk-1.5.9%2B20261217-ios-arm64-unsigned.ipa",
+          "size": 13952208
+        }
+      ]
+    },
+    {
+      "name": "iDuanJu",
+      "bundleIdentifier": "com.hiwiki.my-name-is-alan.iduanju",
+      "developerName": "my-name-is-alan",
+      "localizedDescription": "i短剧是原生 SwiftUI 写的 iOS 多源短剧、视频、漫画与 Telegram 频道聚合播放器（185 stars，GPL-3.0）：内容全部由设备直接向公开站点请求，另有 Kotlin 安卓版。",
+      "iconURL": "https://github.com/my-name-is-alan.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.38-release",
+          "date": "2026-12-23T06:35:37Z",
+          "localizedDescription": "Release v1.0.38-release",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536
+        }
+      ]
+    },
+    {
+      "name": "easy_tv_live",
+      "bundleIdentifier": "com.hiwiki.aiyakuaile.easy_tv_live",
+      "developerName": "aiyakuaile",
+      "localizedDescription": "极简TV 是一款轻量级 IPTV 播放器，支持全平台与安卓电视大屏，可解析 m3u 与 txt 订阅源、合并分组相同频道，并内置可定时更新的电视源。",
+      "iconURL": "https://github.com/aiyakuaile.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.0.3",
+          "date": "2026-12-25T16:45:57Z",
+          "localizedDescription": "Release 3.0.3",
+          "downloadURL": "https://github.com/aiyakuaile/easy_tv_live/releases/download/3.0.3/easyTV-3.0.3.ipa",
+          "size": 18011571
+        }
+      ]
+    },
+    {
+      "name": "PvZ-Portable",
+      "bundleIdentifier": "com.hiwiki.wszqkzqk.pvz-portable",
+      "developerName": "wszqkzqk",
+      "localizedDescription": "一款社区驱动的跨平台《植物大战僵尸：年度版》重制版，旨在为Linux、Windows、macOS、Android、iOS、WebAssembly等平台带来100%原汁原味的游戏体验。",
+      "iconURL": "https://github.com/wszqkzqk.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.3.3",
+          "date": "2026-12-24T02:00:28Z",
+          "localizedDescription": "Release 0.3.3",
+          "downloadURL": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-ios-arm64.ipa",
+          "size": 4333791
+        }
+      ]
+    },
+    {
+      "name": "pikatorrent",
+      "bundleIdentifier": "com.hiwiki.g-ray.pikatorrent",
+      "developerName": "G-Ray",
+      "localizedDescription": "一款跨平台、轻量级的BitTorrent客户端，支持流媒体播放，可在Windows、macOS、Linux、Android和iOS上使用。",
+      "iconURL": "https://github.com/G-Ray.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.15.0",
+          "date": "2026-01-11T16:57:19Z",
+          "localizedDescription": "Release v0.15.0",
+          "downloadURL": "https://github.com/G-Ray/pikatorrent/releases/download/v0.15.0/PikaTorrent-v0.15.0-ios.ipa",
+          "size": 38053348
+        }
+      ]
+    },
+    {
+      "name": "open-apex-drama",
+      "bundleIdentifier": "com.hiwiki.sxuan-coder.open-apex-drama",
+      "developerName": "Sxuan-Coder",
+      "localizedDescription": "open-apex-drama 是第三方水果短剧客户端，免登录免广告免费用，三种短剧类型：真人剧 / AI 漫剧 / AI 短剧。零 star。",
+      "iconURL": "https://github.com/Sxuan-Coder.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.10.3",
+          "date": "2026-12-23T16:50:30Z",
+          "localizedDescription": "Release v1.10.3",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.3/ApexDrama-1.10.3_ios_unsigned.ipa",
+          "size": 21907514
+        }
+      ]
+    },
+    {
+      "name": "placard",
+      "bundleIdentifier": "com.hiwiki.frs0n.placard",
+      "developerName": "frs0n",
+      "localizedDescription": "Placard 是一款 iOS 壁纸管理应用，用于浏览、创建、安装和管理 PosterBoard 自定义交互壁纸，支持把竖版短视频变成锁屏动态壁纸。",
+      "iconURL": "https://github.com/frs0n.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-11-14T07:47:09Z",
+          "localizedDescription": "Release v2.0.3",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
+          "size": 6699817
+        }
+      ]
+    },
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.hiwiki.openanimeflow.animeflow",
+      "developerName": "openAnimeFlow",
+      "localizedDescription": "一款基于 Flutter 的跨平台看番与追番客户端，运行于 Android、iOS、Windows、macOS 和 Linux，支持多数据源播放、弹幕、Anime4K 实时超分辨率与 Bangumi 收藏同步，用于查找、管理并播放动漫。",
+      "iconURL": "https://github.com/openAnimeFlow.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.8.1",
+          "date": "2026-12-18T04:09:18Z",
+          "localizedDescription": "Release v2.8.1",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+          "size": 40083240
+        }
+      ]
+    },
+    {
+      "name": "kgka_Music_hl",
+      "bundleIdentifier": "com.hiwiki.umr-xiaomai.kgka_music_hl",
+      "developerName": "umr-xiaomai",
+      "localizedDescription": "kgka_Music_hl 是 Flutter 酷狗音乐客户端，734 stars，跨平台。",
+      "iconURL": "https://github.com/umr-xiaomai.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "4.0.0",
+          "date": "2026-12-17T15:15:44Z",
+          "localizedDescription": "Release v4.0.0",
+          "downloadURL": "https://github.com/umr-xiaomai/kgka_Music_hl/releases/download/v4.0.0/kgka_music.ipa",
+          "size": 13822996
+        }
+      ]
+    },
+    {
+      "name": "Aether",
+      "bundleIdentifier": "com.hiwiki.zhou-shilin.aether",
+      "developerName": "Zhou-Shilin",
+      "localizedDescription": "Aether（扶摇）是一款面向 Android、iOS 和 macOS 的本地化、高可扩展通用 AI Agent，基于 Pi 框架构建，拥有精致极简的 UI、无缝工具调用和完整的扩展生态系统支持，被定位为移动端的 Codex 替代品。",
+      "iconURL": "https://github.com/Zhou-Shilin.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.1.8",
+          "date": "2026-12-25T15:17:40Z",
+          "localizedDescription": "Release 2.1.8",
+          "downloadURL": "https://github.com/Zhou-Shilin/Aether/releases/download/2.1.8/Aether-2.1.8.ipa",
+          "size": 69413426
+        }
+      ]
+    },
+    {
+      "name": "NinebotDash",
+      "bundleIdentifier": "com.hiwiki.zyfzsi.ninebotdash",
+      "developerName": "zyfzsi",
+      "localizedDescription": "NinebotDash 是九号 / 极核全彩 TFT 仪表的开源投屏工具（iOS / Android / macOS）：自研 FluxCluster 座舱引擎零 WebView 双端直绘，31 套主题热加载、高德骑行导航全主题插拔、GPS+IMU 免蓝牙测速或离线蓝牙实车遥测，GPL-3.0。",
+      "iconURL": "https://github.com/zyfzsi.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "date": "2026-12-17T03:33:50Z",
+          "localizedDescription": "Release v1.7.2",
+          "downloadURL": "https://github.com/zyfzsi/NinebotDash/releases/download/v1.7.2/NinebotDash-1.7.2-build35-unsigned.ipa",
+          "size": 18479014
+        }
+      ]
+    },
+    {
+      "name": "zhihu-minus-minus",
+      "bundleIdentifier": "com.hiwiki.huamurui.zhihu-minus-minus",
+      "developerName": "huamurui",
+      "localizedDescription": "知乎--（减减）是浏览器扩展，把知乎网页版的广告、推荐、登录墙、图片水印、外链跳转、反爬限制全拆掉。",
+      "iconURL": "https://github.com/huamurui.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.10.3",
+          "date": "2026-12-16T15:01:43Z",
+          "localizedDescription": "Release v0.10.3",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "size": 15361147
+        }
+      ]
+    },
+    {
+      "name": "IPA-Decrypt",
+      "bundleIdentifier": "com.hiwiki.re13orn.ipa-decrypt",
+      "developerName": "Re13orn",
+      "localizedDescription": "IPA-Decrypt 是 macOS 与 iOS 上的 IPA 下载解密工具，可抓取 App Store 与 TestFlight 包并复用一次提取的凭据。",
+      "iconURL": "https://github.com/Re13orn.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.8",
+          "date": "2026-12-24T03:09:08Z",
+          "localizedDescription": "Release v1.2.8",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.8/IPA-Decrypt-iOS-1.1.6-unsigned.ipa",
+          "size": 100289966
+        }
+      ]
+    },
+    {
+      "name": "remote-control",
+      "bundleIdentifier": "com.hiwiki.peteroooooooo.remote-control",
+      "developerName": "Peteroooooooo",
+      "localizedDescription": "RemoteControl 是 Windows 局域网一键远程协助工具：无需安装、双击即连（一键 exe 自解压绿色版），扫码 / IP / 主机名 / 记录四种方式连接，带文件传输、剪贴板、消息与开机自启服务，代码基于 gh_8120 修改，内附 36 页技术对比文档。",
+      "iconURL": "https://github.com/Peteroooooooo.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-23T13:05:42Z",
+          "localizedDescription": "Release v1.5.0",
+          "downloadURL": "https://github.com/Peteroooooooo/remote-control/releases/download/v1.5.0/remote-control-ios-unsigned.ipa",
+          "size": 8404965
+        }
+      ]
+    },
+    {
+      "name": "modureader",
+      "bundleIdentifier": "com.hiwiki.sobranie2406.modureader",
+      "developerName": "sobranie2406",
+      "localizedDescription": "Modu Reader（默读）是一款用 Flutter 编写的跨平台开源 AI 电子书阅读器，支持 EPUB、PDF、MOBI、AZW3 等格式导入，并提供 AI 问答、可定制朗读、笔记与 WebDAV 同步。",
+      "iconURL": "https://github.com/sobranie2406.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.17",
+          "date": "2026-12-23T14:34:50Z",
+          "localizedDescription": "Release v1.3.17",
+          "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.17/Modu-1.3.17-ios-arm64.ipa",
+          "size": 59583798
+        }
+      ]
+    },
+    {
+      "name": "AniBaka",
+      "bundleIdentifier": "com.hiwiki.anibakabaka.anibaka",
+      "developerName": "AniBakaBaka",
+      "localizedDescription": "Baka 是一款基于 Flutter 的跨平台番剧聚合与播放客户端，支持多番剧源搜索、弹幕、离线缓存与投屏，可在 Windows、Android、macOS、iOS 和 Android TV 上追番。",
+      "iconURL": "https://github.com/AniBakaBaka.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "5.3.0+261211",
+          "date": "2026-12-12T12:32:00Z",
+          "localizedDescription": "Release 5.3.0+261211",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
+          "size": 23663604
+        }
+      ]
+    },
+    {
+      "name": "course_helper",
+      "bundleIdentifier": "com.hiwiki.anerycoft.course_helper",
+      "developerName": "AneryCoft",
+      "localizedDescription": "课程助手是一款管理学习通与雨课堂课程的 Flutter 移动应用，把签到、随堂练习与投票问卷收进一个界面，主要运行于 Android。",
+      "iconURL": "https://github.com/AneryCoft.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.8",
+          "date": "2026-12-17T10:06:50Z",
+          "localizedDescription": "Release v1.2.8",
+          "downloadURL": "https://github.com/AneryCoft/course_helper/releases/download/v1.2.8/CourseHelper_1.2.8_unsigned.ipa",
+          "size": 26684078
+        }
+      ]
+    },
+    {
+      "name": "swipt",
+      "bundleIdentifier": "com.hiwiki.swipt-automation.swipt",
+      "developerName": "swipt-automation",
+      "localizedDescription": "Swipt 是一套面向 iOS 的通用自动化平台，由 TypeScript SDK、兼容 MCP 的 API、CLI 与 Swiplet 小程序四部分组成。",
+      "iconURL": "https://github.com/swipt-automation.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-25T13:29:57Z",
+          "localizedDescription": "Release nightly",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 71157826
+        }
+      ]
+    },
+    {
+      "name": "debrify",
+      "bundleIdentifier": "com.hiwiki.varunsalian.debrify",
+      "developerName": "varunsalian",
+      "localizedDescription": "一款开源的跨平台媒体聚合中心，将您自己的云存储、WebDAV服务器、IPTV、Stremio插件和YouTube整合到一处，提供统一的电影级播放体验，支持Android、Android TV、iOS、Windows、macOS和Linux。",
+      "iconURL": "https://github.com/varunsalian.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.11.3-alpha.1",
+          "date": "2026-11-24T14:07:46Z",
+          "localizedDescription": "Release v0.11.3-alpha.1",
+          "downloadURL": "https://github.com/varunsalian/debrify/releases/download/v0.11.3-alpha.1/debrify-v0.11.3-alpha.1-tvos-unsigned.ipa",
+          "size": 63091400
+        }
+      ]
+    },
+    {
+      "name": "DD-Remote",
+      "bundleIdentifier": "com.hiwiki.ybblab.dd-remote",
+      "developerName": "ybblab",
+      "localizedDescription": "DD远程让你在电脑、平板或另一部手机上使用 Android 手机里的应用：应用跑在独立虚拟屏幕，实体屏不亮不外放，免 Root、不占 VPN、零服务器，内置 Tailscale 组网，Apache-2.0 开源。",
+      "iconURL": "https://github.com/ybblab.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-25T15:45:56Z",
+          "localizedDescription": "Release v0.4.1",
+          "downloadURL": "https://github.com/ybblab/DD-Remote/releases/download/v0.4.1/DD-Remote-Controller-0.4.1-ios.ipa",
+          "size": 10843479
+        }
+      ]
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "com.hiwiki.81199000.douduo",
+      "developerName": "81199000",
+      "localizedDescription": "DouDuo 是适配 iPhone / iPad 的第三方抖音客户端（SwiftUI 原生）：AVPlayer 播放 + VLC 兜底、秒开加 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索与收藏历史，隐藏 WebView 自动完成 a_bogus 签名，MIT。",
+      "iconURL": "https://github.com/81199000.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-25T12:07:02Z",
+          "localizedDescription": "Release v3.3.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "size": 25364557
+        }
+      ]
+    },
+    {
+      "name": "BiliBiliMApp",
+      "bundleIdentifier": "com.hiwiki.touchfriend.bilibilimapp",
+      "developerName": "TouchFriend",
+      "localizedDescription": "一个通过 iOS 逆向分析实现的无广告版哔哩哔哩客户端，在保留原有功能的基础上专注于广告移除与体验优化，支持去除多种广告、隐藏不常用服务、3 倍速播放等功能。",
+      "iconURL": "https://github.com/TouchFriend.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-11-19T07:47:01Z",
+          "localizedDescription": "Release 3.2.0",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
+          "size": 283797631
+        }
+      ]
+    },
+    {
+      "name": "iDeck",
+      "bundleIdentifier": "com.hiwiki.kuscholar.ideck",
+      "developerName": "kuscholar",
+      "localizedDescription": "iDeck 把 Steam 大屏幕模式搬到 iPhone 与 iPad，通过 Madeira、Wine、FEX 与 Metal 在设备本地运行兼容的 Windows 游戏。",
+      "iconURL": "https://github.com/kuscholar.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.1.3-alpha.6",
+          "date": "2026-11-06T05:45:57Z",
+          "localizedDescription": "Release v0.1.3-alpha.6",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+          "size": 173835258
+        }
+      ]
+    },
+    {
+      "name": "Osmium",
+      "bundleIdentifier": "com.hiwiki.osmiumremote.osmium",
+      "developerName": "OsmiumRemote",
+      "localizedDescription": "Osmium 是面向 Windows、Android 与浏览器的开源远程桌面兼游戏串流工具，支持 4K+ / 240FPS、HDR 与 P2P 直连。",
+      "iconURL": "https://github.com/OsmiumRemote.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.1.0",
+          "date": "2026-12-07T05:21:07Z",
+          "localizedDescription": "Release 1.3.1.0",
+          "downloadURL": "https://github.com/OsmiumRemote/Osmium/releases/download/1.3.1.0/Osmium-iOS-unsigned.ipa",
+          "size": 32614239
+        }
+      ]
+    },
+    {
+      "name": "Ketch",
+      "bundleIdentifier": "com.hiwiki.linroid.ketch",
+      "developerName": "linroid",
+      "localizedDescription": "Ketch 是开源跨平台下载管理器，一套 Kotlin Multiplatform 引擎覆盖手机、桌面、Web、命令行与浏览器扩展，支持多连接并行、多网络聚合与设备互相同步控制下载。",
+      "iconURL": "https://github.com/linroid.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.10.5",
+          "date": "2026-11-14T10:56:14Z",
+          "localizedDescription": "Release v0.10.5",
+          "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+          "size": 29921372
+        }
+      ]
+    },
+    {
+      "name": "bili-music",
+      "bundleIdentifier": "com.hiwiki.aprdeci.bili-music",
+      "developerName": "AprDeci",
+      "localizedDescription": "一款使用Flutter制作的全平台B站源音乐客户端，支持播放、搜索、同步收藏夹、元信息匹配、外部歌单导入和动态取色。",
+      "iconURL": "https://github.com/AprDeci.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.17.0",
+          "date": "2026-12-25T00:22:28Z",
+          "localizedDescription": "Release v1.17.0",
+          "downloadURL": "https://github.com/AprDeci/bili-music/releases/download/v1.17.0/bili-music-v1.17.0.ipa",
+          "size": 18915379
+        }
+      ]
+    },
+    {
+      "name": "legado-ios",
+      "bundleIdentifier": "com.hiwiki.aminark.legado-ios",
+      "developerName": "Aminark",
+      "localizedDescription": "legado-ios 是基于 Swift/SwiftUI 的 iOS 阅读 App，兼容阅读 3.x 书源格式，支持多源搜索、书架管理、原生阅读器和系统朗读。",
+      "iconURL": "https://github.com/Aminark.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.1.29",
+          "date": "2026-12-25T07:40:15Z",
+          "localizedDescription": "Release v0.1.29",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
+          "size": 33499879
+        }
+      ]
+    },
+    {
+      "name": "THLRedGuo",
+      "bundleIdentifier": "com.hiwiki.never88gone.thlredguo",
+      "developerName": "never88gone",
+      "localizedDescription": "糖葫芦Haw 是 Flutter 加 tvOS、HarmonyOS 原生工程组成的全平台短剧聚合播放器，端侧 JS 引擎跑规则，六个平台共用一套内置短剧源。",
+      "iconURL": "https://github.com/never88gone.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-07T15:12:04Z",
+          "localizedDescription": "Release v1.0.0",
+          "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263591514-ios.ipa",
+          "size": 48136373
+        }
+      ]
+    },
+    {
+      "name": "wild",
+      "bundleIdentifier": "com.hiwiki.niuhuan.wild",
+      "developerName": "niuhuan",
+      "localizedDescription": "Wild Novel 是用 Flutter 写的轻小说文库第三方客户端，覆盖 iOS、Android 与三个桌面系统，提供竖屏自动滚动等阅读功能。",
+      "iconURL": "https://github.com/niuhuan.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.0.15",
+          "date": "2026-09-28T09:04:25Z",
+          "localizedDescription": "Release v0.0.15",
+          "downloadURL": "https://github.com/niuhuan/wild/releases/download/v0.0.15/wild-v0.0.15-ios-nosign.ipa",
+          "size": 22251729
+        }
+      ]
+    },
+    {
+      "name": "VisionMPV",
+      "bundleIdentifier": "com.hiwiki.sunweike.visionmpv",
+      "developerName": "sunweike",
+      "localizedDescription": "视界 MPV 是面向电视与家庭影院的播放器，覆盖 Windows、macOS、Linux 与 Android，主打杜比视界与蓝光原盘。",
+      "iconURL": "https://github.com/sunweike.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.39.2",
+          "date": "2026-12-24T19:56:29Z",
+          "localizedDescription": "Release v1.39.2",
+          "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.39.2/VisionMPV-iOS-arm64-v1.39.2-unsigned.ipa",
+          "size": 65711307
+        }
+      ]
+    },
+    {
+      "name": "vibex",
+      "bundleIdentifier": "com.hiwiki.vibex-ai.vibex",
+      "developerName": "vibex-ai",
+      "localizedDescription": "Vibex 是基于 Agent Client Protocol 的本地优先 AI 编码工作台（Rust + GPUI）：Claude Code、Codex、OpenCode 与任意 ACP Agent 同窗协作，Agent 子团队委派、并行 worktree、手机同会话、协议互译的本地 Gateway，AGPL-3.0，五端覆盖桌面与移动。",
+      "iconURL": "https://github.com/vibex-ai.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-24T01:04:41Z",
+          "localizedDescription": "Release v0.2.0",
+          "downloadURL": "https://github.com/vibex-ai/vibex/releases/download/v0.2.0/vibex-0.2.0-ios-unsigned.ipa",
+          "size": 33417485
+        }
+      ]
+    },
+    {
+      "name": "TiebaPure-iOS",
+      "bundleIdentifier": "com.hiwiki.infinityf4p.tiebapure-ios",
+      "developerName": "infinityf4p",
+      "localizedDescription": "TiebaPure-iOS 是基于 SwiftUI 构建的非官方百度贴吧 iOS 客户端，支持免登录浏览公开内容，登录后可用收藏、签到与发帖回复等功能，适配 iOS 16.4 及以上版本。",
+      "iconURL": "https://github.com/infinityf4p.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.4.15",
+          "date": "2026-10-10T06:07:37Z",
+          "localizedDescription": "Release v1.4.15",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637
+        }
+      ]
+    },
+    {
+      "name": "FocuBili",
+      "bundleIdentifier": "com.hiwiki.l1xu4n.focubili",
+      "developerName": "L1Xu4n",
+      "localizedDescription": "FocuBili（焦点哔哩）是一个基于 Flutter 的第三方哔哩哔哩客户端，提供 Android 与 Windows 版本，以主动搜索与专注观看为核心，取消无限推荐流，帮助用户减少干扰、专注学习。",
+      "iconURL": "https://github.com/L1Xu4n.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.9.1",
+          "date": "2026-12-03T11:01:01Z",
+          "localizedDescription": "Release v1.9.1",
+          "downloadURL": "https://github.com/L1Xu4n/FocuBili/releases/download/v1.9.1/FocuBili-v1.9.1-ios-unsigned.ipa",
+          "size": 22012768
+        }
+      ]
+    },
+    {
+      "name": "Dramora",
+      "bundleIdentifier": "com.hiwiki.dearlicy.dramora",
+      "developerName": "DearLicy",
+      "localizedDescription": "果幕（Dramora）是基于 Flutter 的黄果短剧第三方客户端，为竖屏短剧重做内容发现、沉浸播放、离线缓存与横竖屏切换，支持 Android 与 iOS。",
+      "iconURL": "https://github.com/DearLicy.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.4.40",
+          "date": "2026-12-14T19:10:15Z",
+          "localizedDescription": "Release v1.4.40",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa",
+          "size": 11206171
+        }
+      ]
+    },
+    {
+      "name": "TVBox-tvs",
+      "bundleIdentifier": "com.hiwiki.yuluoos.tvbox-tvs",
+      "developerName": "yuluoos",
+      "localizedDescription": "TVS 是一款基于 Flutter 的 TVBox 类空壳聚合播放器，运行于 Android TV、Android、iOS 与 macOS，自身不内置内容，需用户导入羊壳订阅与直播源后使用。",
+      "iconURL": "https://github.com/yuluoos.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.10",
+          "date": "2026-12-02T11:50:43Z",
+          "localizedDescription": "Release v1.2.10",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.10/tvs-selfsign-1.2.10.ipa",
+          "size": 35825052
+        }
+      ]
+    },
+    {
+      "name": "yuyue",
+      "bundleIdentifier": "com.hiwiki.inokoru.yuyue",
+      "developerName": "inokoru",
+      "localizedDescription": "语阅 Yuyue 是无账号本地阅读器，覆盖 Mac / Windows / Android / iPhone / iPad：EPUB / PDF / TXT / MOBI 等 格式阅读，逐句朗读高亮、双语对照、笔记导出与 iCloud / WebDAV / S3 自有网盘同步，Rust 共用核心 + 各端原生界面，GPL-3.0。",
+      "iconURL": "https://github.com/inokoru.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-19T01:52:04Z",
+          "localizedDescription": "Release v0.3.1",
+          "downloadURL": "https://github.com/inokoru/yuyue/releases/download/v0.3.1/Yuyue-ios-unsigned.ipa",
+          "size": 79449156
+        }
+      ]
+    },
+    {
+      "name": "codex-mobile-bridge",
+      "bundleIdentifier": "com.hiwiki.try2love.codex-mobile-bridge",
+      "developerName": "try2love",
+      "localizedDescription": "codex-mobile-bridge 是 Python 本地代理，从手机/平板/电脑浏览器继续 Codex/Claude/Zcode CLI 会话，兼容官方登录和自建服务器。",
+      "iconURL": "https://github.com/try2love.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.2.4-preview.3",
+          "date": "2026-12-23T19:59:00Z",
+          "localizedDescription": "Release v2.2.4-preview.3",
+          "downloadURL": "https://github.com/try2love/codex-mobile-bridge/releases/download/v2.2.4-preview.3/Codex-Mobile-Bridge-2.2.4-preview.3-iOS-unsigned.ipa",
+          "size": 16153824
+        }
+      ]
+    },
+    {
+      "name": "QQ-Zone-Restore-Archive",
+      "bundleIdentifier": "com.hiwiki.xiaosu19.qq-zone-restore-archive",
+      "developerName": "xiaosu19",
+      "localizedDescription": "QQ-Zone-Restore-Archive 是 Rust 跨平台工具，从仍可访问的端点归档老 QQ 空间动态、相册、留言板。",
+      "iconURL": "https://github.com/xiaosu19.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-10-19T07:50:05Z",
+          "localizedDescription": "Release v1.1.2",
+          "downloadURL": "https://github.com/xiaosu19/QQ-Zone-Restore-Archive/releases/download/v1.1.2/QzoneArchive-v1.1.2-ios-arm64-unsigned.ipa",
+          "size": 14728427
+        }
+      ]
+    },
+    {
+      "name": "CatPawOpen",
+      "bundleIdentifier": "com.hiwiki.catpawapp.catpawopen",
+      "developerName": "CatPawApp",
+      "localizedDescription": "CatPawOpen 是 CatVodOpen 的延续开发项目，提供 iOS、鸿蒙与 Windows 安装包，并在应用内嵌入 Node.js 运行时以支持 JS 视频源配置。",
+      "iconURL": "https://github.com/CatPawApp.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "beta",
+          "date": "2025-01-15T11:44:39Z",
+          "localizedDescription": "Release beta",
+          "downloadURL": "https://github.com/CatPawApp/CatPawOpen/releases/download/beta/ios_open_2.0.3_beta4.ipa",
+          "size": 43591528
+        }
+      ]
+    },
+    {
+      "name": "Amethyst-iOS-MyRemastered",
+      "bundleIdentifier": "com.hiwiki.herbrine8403.amethyst-ios-myremastered",
+      "developerName": "herbrine8403",
+      "localizedDescription": "Air（Amethyst iOS Remastered）是 iOS 上的 Minecraft Java 版启动器重制版（Java，GPL-3.0，232 stars）：自动选渲染后端与 JVM 版本，内置 Modrinth / CurseForge 资源管理，支持本地与第三方账号，iOS 14.0 起可玩。",
+      "iconURL": "https://github.com/herbrine8403.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "5.1.0",
+          "date": "2026-10-01T01:38:02Z",
+          "localizedDescription": "Release 5.1.0",
+          "downloadURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/releases/download/5.1.0/Air-5.1.0.ipa",
+          "size": 244024897
+        }
+      ]
+    },
+    {
+      "name": "MyGoolApk",
+      "bundleIdentifier": "com.hiwiki.xiaomengxinx.mygoolapk",
+      "developerName": "XiaoMengXinX",
+      "localizedDescription": "用 Go 与 NSGo 写的第三方酷安客户端，一套代码覆盖 Android、iOS、macOS 与 Windows，界面照官方 iOS 16.7.4 复刻。",
+      "iconURL": "https://github.com/XiaoMengXinX.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.2.10",
+          "date": "2026-12-25T12:21:45Z",
+          "localizedDescription": "Release v0.2.10",
+          "downloadURL": "https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.10/mygoolapk-0.2.10-ios.ipa",
+          "size": 14050683
+        }
+      ]
+    },
+    {
+      "name": "xplayer",
+      "bundleIdentifier": "com.hiwiki.tnt-likely.xplayer",
+      "developerName": "TNT-Likely",
+      "localizedDescription": "XPlayer 是基于 Flutter 与 libmpv 的 IPTV 播放器，覆盖 Android TV、iOS、macOS、Windows 与 Linux。",
+      "iconURL": "https://github.com/TNT-Likely.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-11-21T16:23:37Z",
+          "localizedDescription": "Release 2.7.0",
+          "downloadURL": "https://github.com/TNT-Likely/xplayer/releases/download/2.7.0/xplayer-2.7.0-unsigned.ipa",
+          "size": 21477961
+        }
+      ]
+    },
+    {
+      "name": "Zhihu-Hyperion",
+      "bundleIdentifier": "com.hiwiki.eltavine.zhihu-hyperion",
+      "developerName": "eltavine",
+      "localizedDescription": "Zhihu-Hyperion 是一款去广告、占用低、AI 加持的第三方知乎客户端，基于 Kotlin Multiplatform 覆盖 Android、iOS 与三大桌面平台，屏蔽推广软文与盐选内容，并用本地推荐算法把信息流主导权交还用户。",
+      "iconURL": "https://github.com/eltavine.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-11-16T12:54:17Z",
+          "localizedDescription": "Release nightly",
+          "downloadURL": "https://github.com/eltavine/Zhihu-Hyperion/releases/download/nightly/zhihu-hyperion-ios-arm64-unsigned.ipa",
+          "size": 24045138
+        }
+      ]
+    },
+    {
+      "name": "ant-video",
+      "bundleIdentifier": "com.hiwiki.ant-video.ant-video",
+      "developerName": "ant-video",
+      "localizedDescription": "一款跨平台影音娱乐应用，集影视、音乐、阅读、漫画、磁力、直播于一体，支持Android、iOS、macOS、Windows和Android TV。",
+      "iconURL": "https://github.com/ant-video.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-11-08T07:16:44Z",
+          "localizedDescription": "Release 2.0.6",
+          "downloadURL": "https://github.com/ant-video/ant-video/releases/download/2.0.6/ant_video.ipa",
+          "size": 114915654
+        }
+      ]
+    },
+    {
+      "name": "ClashNova",
+      "bundleIdentifier": "com.hiwiki.clashnova-dev.clashnova",
+      "developerName": "clashnova-dev",
+      "localizedDescription": "ClashNova 是基于 sing-box 内核的跨平台代理客户端（Windows / macOS / Linux），Vue 3 + Tauri 2 构建，订阅导入即用，解析、路由与出站全部在本机完成。",
+      "iconURL": "https://github.com/clashnova-dev.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.1.15-nsh",
+          "date": "2026-12-24T20:43:32Z",
+          "localizedDescription": "Release v0.1.15-nsh",
+          "downloadURL": "https://github.com/clashnova-dev/ClashNova/releases/download/v0.1.15-nsh/ClashNova-NSH-0.1.15-iOS-unsigned.ipa",
+          "size": 61988103
+        }
+      ]
+    },
+    {
+      "name": "EasyCopy",
+      "bundleIdentifier": "com.hiwiki.huangusaki.easycopy",
+      "developerName": "huangusaki",
+      "localizedDescription": "EasyCopy 是基于 Flutter 的第三方拷贝漫画客户端，支持 Android 与 Windows，通过后台 WebView 提取站点数据并由原生界面渲染，提供分类发现、搜索、离线缓存与阅读设置。",
+      "iconURL": "https://github.com/huangusaki.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-11-15T01:36:17Z",
+          "localizedDescription": "Release v2.9.0",
+          "downloadURL": "https://github.com/huangusaki/EasyCopy/releases/download/v2.9.0/EasyCopy-2.9.0-ios-arm64.ipa",
+          "size": 13453353
+        }
+      ]
+    },
+    {
+      "name": "swift-c001apk",
+      "bundleIdentifier": "com.hiwiki.asrielxuwu.swift-c001apk",
+      "developerName": "AsrielXuwu",
+      "localizedDescription": "Swift C001APK 是 iOS 上的开源第三方酷安客户端，用 Swift 6 与 SwiftUI 原生重写，无广告零追踪，支持双轨收藏。",
+      "iconURL": "https://github.com/AsrielXuwu.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T02:08:57Z",
+          "localizedDescription": "Release v3.0.0",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
+          "size": 11329022
+        }
+      ]
+    },
+    {
+      "name": "AIBOX-public",
+      "bundleIdentifier": "com.hiwiki.yunwuee.aibox-public",
+      "developerName": "yunwuee",
+      "localizedDescription": "AIBOX 是 Flutter 三端内容聚合客户端，影视、小说、漫画一体的源管理运行环境，配套 AI Skill 按真实证据写源验收，本仓库只发布安装包不含源码。",
+      "iconURL": "https://github.com/yunwuee.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.1.62",
+          "date": "2026-12-13T13:12:15Z",
+          "localizedDescription": "Release v0.1.62",
+          "downloadURL": "https://github.com/yunwuee/AIBOX-public/releases/download/v0.1.62/AIBOX-v0.1.62-ios-unsigned.ipa",
+          "size": 110231047
+        }
+      ]
+    },
+    {
+      "name": "sky-tv",
+      "bundleIdentifier": "com.hiwiki.sky22333.sky-tv",
+      "developerName": "sky22333",
+      "localizedDescription": "基于 Flutter 的跨平台视频播放器空壳应用，支持导入自建影视源（maccms V10）与 IPTV 直播源（M3U、M3U8、TXT、JSON），用于搜索、分类、播放、收藏与继续观看。",
+      "iconURL": "https://github.com/sky22333.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-10-03T04:30:08Z",
+          "localizedDescription": "Release v1.0.3",
+          "downloadURL": "https://github.com/sky22333/sky-tv/releases/download/v1.0.3/sky-tv-ios-arm64-unsigned.ipa",
+          "size": 17090693
+        }
+      ]
+    },
+    {
+      "name": "mr",
+      "bundleIdentifier": "com.hiwiki.dandanllab.mr",
+      "developerName": "DandanLLab",
+      "localizedDescription": "MR 是一款基于 Flutter 的跨平台多媒体阅读器，兼容阅读（Legado）书源规则，支持小说、漫画、音频、视频与本地书。",
+      "iconURL": "https://github.com/DandanLLab.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2609127-dev",
+          "date": "2026-09-12T06:24:42Z",
+          "localizedDescription": "Release v2609127-dev",
+          "downloadURL": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_ios.ipa",
+          "size": 20996360
+        }
+      ]
+    },
+    {
+      "name": "NexHub",
+      "bundleIdentifier": "com.hiwiki.nexhub-app.nexhub",
+      "developerName": "nexhub-app",
+      "localizedDescription": "一个基于Flutter构建的跨平台媒体聚合客户端，将动漫、漫画、小说、影视四类内容统一到一个应用中浏览、搜索、阅读与观看。",
+      "iconURL": "https://github.com/nexhub-app.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "4.0.0-beta.10",
+          "date": "2026-12-25T04:55:43Z",
+          "localizedDescription": "Release v4.0.0-beta.10",
+          "downloadURL": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-ios.ipa",
+          "size": 44479551
+        }
+      ]
+    },
+    {
+      "name": "meow",
+      "bundleIdentifier": "com.hiwiki.upchr.meow",
+      "developerName": "upchr",
+      "localizedDescription": "猫窝 Meow 是一款跨端影视客户端，用同一套 JVM 宿主和 spider jar 同时服务浏览器、Windows 桌面与 Android TV。",
+      "iconURL": "https://github.com/upchr.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "release-v1.6.11",
+          "date": "2026-12-25T10:17:12Z",
+          "localizedDescription": "Release release-v1.6.11",
+          "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.6.11/Meow-unsigned.ipa",
+          "size": 110148468
+        }
+      ]
+    },
+    {
+      "name": "Bili.Libre.Speed",
+      "bundleIdentifier": "com.hiwiki.ucxn.bili.libre.speed",
+      "developerName": "ucxn",
+      "localizedDescription": "Bili.Libre.Speed（PiliBro FreeRate）是基于 Flutter 的 B 站第三方客户端 PiliPlus 增强分支：自由倍速与观看统计、真实业务级 CDN 测速、弱网高峰策略、离线解码实验室与 TV 遥控模式，全平台覆盖",
+      "iconURL": "https://github.com/ucxn.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.0.1.666",
+          "date": "2026-12-22T17:33:03Z",
+          "localizedDescription": "Release 3.0.1.666",
+          "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.666/PiliBro_ios_3.0.1%2B261223-001038.ipa",
+          "size": 30324792
+        }
+      ]
+    },
+    {
+      "name": "Lilt",
+      "bundleIdentifier": "com.hiwiki.amamiya23.lilt",
+      "developerName": "Amamiya23",
+      "localizedDescription": "Lilt 是基于 MyGo 构建的 QQ 音乐原生 UI 客户端（Windows / macOS / Linux），Go 实现，扫码登录、每日推荐、音质切换、音量平衡与桌面歌词，AGPL-3.0 开源。",
+      "iconURL": "https://github.com/Amamiya23.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2026-12-24T11:37:07Z",
+          "localizedDescription": "Release v0.8.1",
+          "downloadURL": "https://github.com/Amamiya23/Lilt/releases/download/v0.8.1/lilt-0.8.1-ios-arm64.ipa",
+          "size": 10218636
+        }
+      ]
+    },
+    {
+      "name": "RustEpubReader",
+      "bundleIdentifier": "com.hiwiki.zhongbai2333.rustepubreader",
+      "developerName": "zhongbai2333",
+      "localizedDescription": "RustEpubReader 是一款用 Rust 编写的跨平台 EPUB 阅读器，支持桌面端（Windows、Linux、macOS）与 Android，提供书库管理、多种阅读模式、外观自定义与局域网传书。",
+      "iconURL": "https://github.com/zhongbai2333.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-25T05:18:54Z",
+          "localizedDescription": "Release v2.1.0",
+          "downloadURL": "https://github.com/zhongbai2333/RustEpubReader/releases/download/v2.1.0/RustEpubReader-iOS-arm64-v2.1.0-unsigned.ipa",
+          "size": 14148576
+        }
+      ]
+    },
+    {
+      "name": "synctv-app",
+      "bundleIdentifier": "com.hiwiki.synctv-org.synctv-app",
+      "developerName": "synctv-org",
+      "localizedDescription": "SyncTV App 是 Flutter 开发的跨端同步观影客户端：多人共享播放状态并实时纠偏，覆盖六大平台，支持房间体系、丰富片源、弹幕聊天与 WebRTC 语音，需配套自建 SyncTV 服务端",
+      "iconURL": "https://github.com/synctv-org.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.1.37",
+          "date": "2026-11-27T12:33:21Z",
+          "localizedDescription": "Release v1.1.37",
+          "downloadURL": "https://github.com/synctv-org/synctv-app/releases/download/v1.1.37/SyncTV-1.1.37%2B36-ios-signed.ipa",
+          "size": 62769386
+        }
+      ]
+    },
+    {
+      "name": "wotv-releases",
+      "bundleIdentifier": "com.hiwiki.wuzhenghua-xijiang.wotv-releases",
+      "developerName": "wuzhenghua-xijiang",
+      "localizedDescription": "沃TV 是一款用 Flutter 开发的跨平台影视客户端，覆盖 Android、iOS、macOS 与 Windows，本仓库只提供安装包与版本信息，不包含应用源码。",
+      "iconURL": "https://github.com/wuzhenghua-xijiang.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.20",
+          "date": "2026-12-25T12:11:19Z",
+          "localizedDescription": "Release v1.2.20",
+          "downloadURL": "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.20/WoTV-iOS-universal-1.2.20.ipa",
+          "size": 33057764
+        }
+      ]
+    },
+    {
+      "name": "GardendlessLoader",
+      "bundleIdentifier": "com.hiwiki.dey410.gardendlessloader",
+      "developerName": "Dey410",
+      "localizedDescription": "一款轻量级跨平台加载器，用于在Android、iOS和鸿蒙/OpenHarmony设备上导入和运行PvZ2 Gardendless的本地资源。",
+      "iconURL": "https://github.com/Dey410.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-15T17:36:28Z",
+          "localizedDescription": "Release v0.9.1",
+          "downloadURL": "https://github.com/Dey410/GardendlessLoader/releases/download/v0.9.1/GardendlessLoader-unsigned-v0.9.1.ipa",
+          "size": 14260548
+        }
+      ]
+    },
+    {
+      "name": "MicYou-iOS",
+      "bundleIdentifier": "com.hiwiki.micyou-dev.micyou-ios",
+      "developerName": "MicYou-Dev",
+      "localizedDescription": "MicYou for iOS 把 iPhone 或 iPad 当作电脑麦克风，通过 Bonjour 与局域网把音频推给 MicYou 桌面端生成虚拟麦克风。",
+      "iconURL": "https://github.com/MicYou-Dev.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-10-22T15:40:37Z",
+          "localizedDescription": "Release v1.2.1",
+          "downloadURL": "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.2.1/MicYou-1.2.1-LiveContainer.ipa",
+          "size": 3077237
+        }
+      ]
+    },
+    {
+      "name": "TiebaLite-IOS",
+      "bundleIdentifier": "com.hiwiki.toamdou.tiebalite-ios",
+      "developerName": "toamdou",
+      "localizedDescription": "贴吧 Lite-IOS 是一款第三方百度贴吧 iOS 客户端，使用 Swift 6 与 UIKit 原生开发，最低支持 iOS 17，提供关注吧、动态、吧页、帖子浏览与点赞收藏、一键签到等轻互动功能。",
+      "iconURL": "https://github.com/toamdou.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-10-22T11:11:42Z",
+          "localizedDescription": "Release v2.2.0",
+          "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v2.2.0/TiebaLite-v2.2.0.ipa",
+          "size": 4560839
+        }
+      ]
+    },
+    {
+      "name": "guoapp-tvos",
+      "bundleIdentifier": "com.hiwiki.lukaschan.guoapp-tvos",
+      "developerName": "lukaschan",
+      "localizedDescription": "红果 tvOS 是红果鉴/真果鉴的 Apple TV 原生短剧客户端，SwiftUI 界面加 Go 核心与 MPVKit 播放，在大屏上追红果短剧。",
+      "iconURL": "https://github.com/lukaschan.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "tvos-v2.66",
+          "date": "2026-12-08T13:08:17Z",
+          "localizedDescription": "Release tvos-v2.66",
+          "downloadURL": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.66/hongguojian-2.66-tvos-unsigned.ipa",
+          "size": 28043021
+        }
+      ]
+    },
+    {
+      "name": "seacloud",
+      "bundleIdentifier": "com.hiwiki.mowen559.seacloud",
+      "developerName": "Mowen559",
+      "localizedDescription": "SeaCloud 是海阔视界低代码规则在 Android 与 Windows 上的执行沙箱（Dart / Flutter，2 stars，GPL-3.0）：渲染动态组件与播放源，本身不内置任何音视频内容。",
+      "iconURL": "https://github.com/Mowen559.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-11T18:38:29Z",
+          "localizedDescription": "Release v1.1.0",
+          "downloadURL": "https://github.com/Mowen559/seacloud/releases/download/v1.1.0/MoHai-iOS-v1.1.0.ipa",
+          "size": 49099827
+        }
+      ]
+    },
+    {
+      "name": "lx-music-desktop-enhanced",
+      "bundleIdentifier": "com.hiwiki.xinzhihong-ship-it.lx-music-desktop-enhanced",
+      "developerName": "xinzhihong-ship-it",
+      "localizedDescription": "LX Music 桌面版增强版是一款基于 LX Music 二次开发的跨平台桌面音乐播放器，新增多平台听歌识曲、B 站地址播放、高音质与 MPV Bit Perfect 播放。",
+      "iconURL": "https://github.com/xinzhihong-ship-it.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.1.0-native.3",
+          "date": "2026-12-24T16:46:21Z",
+          "localizedDescription": "Release v0.1.0-native.3",
+          "downloadURL": "https://github.com/xinzhihong-ship-it/lx-music-desktop-enhanced/releases/download/v0.1.0-native.3/LX-Music-0.1.0-ios-unsigned.ipa",
+          "size": 13002319
+        }
+      ]
+    },
+    {
+      "name": "Night-Reader",
+      "bundleIdentifier": "com.hiwiki.bennytsai1234.night-reader",
+      "developerName": "bennytsai1234",
+      "localizedDescription": "夜讀（Night Reader）是一款 Flutter 编写的 Android 小说阅读器，支持自管书源、本地 TXT、阅读排版、TTS 朗读与离线缓存。",
+      "iconURL": "https://github.com/bennytsai1234.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.4.6-beta.145",
+          "date": "2026-12-21T16:17:02Z",
+          "localizedDescription": "Release v0.4.6-beta.145",
+          "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.6-beta.145/night-reader-unsigned.ipa",
+          "size": 20049461
+        }
+      ]
+    },
+    {
+      "name": "PineVault",
+      "bundleIdentifier": "com.hiwiki.caochuankuan.pinevault",
+      "developerName": "caochuankuan",
+      "localizedDescription": "松匣（PineVault）是一款离线优先的多端密码管理器，使用 Flutter 开发，支持 macOS/Windows/Linux/Android，通过坚果云 WebDAV 同步加密密码库，支持 KDBX 导入导出。",
+      "iconURL": "https://github.com/caochuankuan.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-09-15T04:31:33Z",
+          "localizedDescription": "Release v1.0.9",
+          "downloadURL": "https://github.com/caochuankuan/PineVault/releases/download/v1.0.9/Songxia-iOS-v1.0.9.ipa",
+          "size": 9142085
+        }
+      ]
+    },
+    {
+      "name": "OpenBiliClaw-mobile",
+      "bundleIdentifier": "com.hiwiki.whiteguo233.openbiliclaw-mobile",
+      "developerName": "whiteguo233",
+      "localizedDescription": "OpenBiliClaw-mobile 是 OpenBiliClaw 的 Flutter 客户端，连接本地后端提供推荐、AI 对话与画像，内置 B 站播放器与 Tailscale。",
+      "iconURL": "https://github.com/whiteguo233.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.3.160",
+          "date": "2026-11-05T07:57:05Z",
+          "localizedDescription": "Release v0.3.160",
+          "downloadURL": "https://github.com/whiteguo233/OpenBiliClaw-mobile/releases/download/v0.3.160/OpenBiliClaw-iOS-unsigned-v0.3.160.ipa",
+          "size": 24412796
+        }
+      ]
+    },
+    {
+      "name": "zhenguo-app",
+      "bundleIdentifier": "com.hiwiki.youniube.zhenguo-app",
+      "developerName": "youniube",
+      "localizedDescription": "zhenguo-app 是红果鉴/真果鉴的活跃开发线，站源协议全部下沉 Go 设备端核心，快照按轮次修复验证，支持直播回看与 Android 6 兼容版。",
+      "iconURL": "https://github.com/youniube.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.2.171",
+          "date": "2026-10-18T18:14:10Z",
+          "localizedDescription": "Release v0.2.171",
+          "downloadURL": "https://github.com/youniube/zhenguo-app/releases/download/v0.2.171/hongguojian-0.2.171%2B2184-ios.ipa",
+          "size": 33480566
+        }
+      ]
+    },
+    {
+      "name": "HG-ios",
+      "bundleIdentifier": "com.hiwiki.a54731037.hg-ios",
+      "developerName": "a54731037",
+      "localizedDescription": "红果果是 iOS 26 液态玻璃风格的短剧客户端，从发现、分区、刷剧、搜索到播放、收藏与历史一条线打通，SwiftUI 原生实现。",
+      "iconURL": "https://github.com/a54731037.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.81-115",
+          "date": "2026-12-25T08:07:47Z",
+          "localizedDescription": "Release v1.3.81-115",
+          "downloadURL": "https://github.com/a54731037/HG-ios/releases/download/v1.3.81-115/Hongguo-1.3.81-115-unsigned.ipa",
+          "size": 11162793
+        }
+      ]
+    },
+    {
+      "name": "SwiftPili",
+      "bundleIdentifier": "com.hiwiki.haikiseven.swiftpili",
+      "developerName": "haikiseven",
+      "localizedDescription": "SwiftPili 是 iOS / iPadOS 18+ 上的哔哩哔哩第三方客户端，SwiftUI 原生实现，支持 DASH 播放与 4K 投屏。",
+      "iconURL": "https://github.com/haikiseven.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.1.0-rc4",
+          "date": "2026-12-24T19:53:47Z",
+          "localizedDescription": "Release v1.1.0-rc4",
+          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc4/SwiftPili-v1.1.0-rc4.ipa",
+          "size": 71287794
+        }
+      ]
+    },
+    {
+      "name": "Venera-Plus",
+      "bundleIdentifier": "com.hiwiki.venera-works.venera-plus",
+      "developerName": "Venera-Works",
+      "localizedDescription": "Venera-Plus 是基于 Venera 的跨平台漫画阅读器，本地文件、六大网盘与漫画源扩展三路阅读，支持 Bangumi 同步与数据备份迁移。",
+      "iconURL": "https://github.com/Venera-Works.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.2.5",
+          "date": "2026-12-17T16:20:25Z",
+          "localizedDescription": "Release v3.2.5",
+          "downloadURL": "https://github.com/Venera-Works/Venera-Plus/releases/download/v3.2.5/VeneraPlus-ios-3.2.5%2B45.ipa",
+          "size": 30264215
+        }
+      ]
+    },
+    {
+      "name": "iMusic",
+      "bundleIdentifier": "com.hiwiki.dreamdzl.imusic",
+      "developerName": "DreamDZL",
+      "localizedDescription": "iMusic 是一款 iOS 27+ 原生音乐客户端，采用 Apple Music 风格 SwiftUI 界面与 Liquid Glass 外观，支持 LX 音源播放、自托管 LX Sync 同步与歌单本地副本导入。",
+      "iconURL": "https://github.com/DreamDZL.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-14T15:18:55Z",
+          "localizedDescription": "Release v2.2",
+          "downloadURL": "https://github.com/DreamDZL/iMusic/releases/download/v2.2/imusic_ios_2.2.ipa",
+          "size": 5916308
+        }
+      ]
+    },
+    {
+      "name": "DComicReborn",
+      "bundleIdentifier": "com.hiwiki.hanerx.dcomicreborn",
+      "developerName": "hanerx",
+      "localizedDescription": "DComicReborn 是基于 Flutter 的第三方多源漫画阅读应用，支持 Android、iOS 与 Windows，可浏览拷贝、热辣、再漫画等来源并跨源绑定收藏，配套自托管 Go 同步服务器实现多设备接力。",
+      "iconURL": "https://github.com/hanerx.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.5.16",
+          "date": "2026-11-22T12:17:11Z",
+          "localizedDescription": "Release 2.5.16",
+          "downloadURL": "https://github.com/hanerx/DComicReborn/releases/download/2.5.16/ios-release.ipa",
+          "size": 17607821
+        }
+      ]
+    },
+    {
+      "name": "RubyReel",
+      "bundleIdentifier": "com.hiwiki.mengangs.rubyreel",
+      "developerName": "mengangs",
+      "localizedDescription": "RubyReel 是作者发布的 iOS 26 及以上版本短剧影院应用安装包仓库，提供无签名通用 IPA 与版本说明，用 SwiftUI 等原生框架构建。",
+      "iconURL": "https://github.com/mengangs.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-28T06:46:29Z",
+          "localizedDescription": "Release v1.3.0",
+          "downloadURL": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+          "size": 18250626
+        }
+      ]
+    },
+    {
+      "name": "Moumusic",
+      "bundleIdentifier": "com.hiwiki.jiajia2222.moumusic",
+      "developerName": "jiajia2222",
+      "localizedDescription": "面向 iOS 与 Android 的跨平台音乐客户端，使用用户自行导入的 LX User API 音源解析播放，并支持聚合搜索与同步歌词",
+      "iconURL": "https://github.com/jiajia2222.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.36",
+          "date": "2026-09-25T09:26:13Z",
+          "localizedDescription": "Release v1.0.36",
+          "downloadURL": "https://github.com/jiajia2222/Moumusic/releases/download/v1.0.36/Moumusic-unsigned.ipa",
+          "size": 13142209
+        }
+      ]
+    },
+    {
+      "name": "ikan_source",
+      "bundleIdentifier": "com.hiwiki.qucomic.ikan_source",
+      "developerName": "qucomic",
+      "localizedDescription": "爱看把不同网站的内容源变成可订阅的 JSON 规则，客户端据此完成小说、漫画与视频的发现、搜索、目录和正文解析。",
+      "iconURL": "https://github.com/qucomic.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-12-18T15:20:39Z",
+          "localizedDescription": "Release v2.3.1",
+          "downloadURL": "https://github.com/qucomic/ikan_source/releases/download/v2.3.1/Ikan-unsigned.ipa",
+          "size": 24359218
+        }
+      ]
+    },
+    {
+      "name": "PiliPod",
+      "bundleIdentifier": "com.hiwiki.bptpw.pilipod",
+      "developerName": "BPTPW",
+      "localizedDescription": "PiliPod 是一款用 Swift 开发的 B站 第三方客户端，面向 iOS 26 及以上系统，提供视频与直播播放、弹幕、缓存与搜索等功能。",
+      "iconURL": "https://github.com/BPTPW.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-15T15:08:17Z",
+          "localizedDescription": "Release 0.4.1",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.1/PiliPod.0.4.1%2B470.ipa",
+          "size": 8930181
+        }
+      ]
+    },
+    {
+      "name": "ExPiliPlus",
+      "bundleIdentifier": "com.hiwiki.sanshanhyo.expiliplus",
+      "developerName": "sanshanhyo",
+      "localizedDescription": "ExPiliPlus 是一款用 Flutter 开发的哔哩哔哩第三方客户端，基于 PiliPlus 二次开发，加入自定义字体、GIF 录制、分享票与随机播放等个性化功能，支持多平台。",
+      "iconURL": "https://github.com/sanshanhyo.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-06T08:25:16Z",
+          "localizedDescription": "Release v1.0.3",
+          "downloadURL": "https://github.com/sanshanhyo/ExPiliPlus/releases/download/v1.0.3/ExPiliplus_ios_1.0.3.ipa",
+          "size": 32229295
+        }
+      ]
+    },
+    {
+      "name": "origo-x",
+      "bundleIdentifier": "com.hiwiki.miloquinn.origo-x",
+      "developerName": "miloquinn",
+      "localizedDescription": "# 元知（Origo X）v3.3.4+261224108 (2026-12-21)\n\n- [修复] **EPUB 目录跳转**：修正部分电子书中多个目录项跳到同一章、当前章节高亮与正文不一致的问题。\n- [优化] **上下滚动**：长章节连续滑动、跨段和自动滚动时减少卡顿，暂停后保留阅读位置。\n- [修复] **书签同步**：合并同一位置的旧书签时保留页码和批注，避免同步卡在起点。\n- [修复] **书架同步**：遇到损坏的上级书架或循环嵌套时，其他记录可继续同步。\n- [新增] **同步诊断**：云同步失败后，可在反馈中添加诊断附件，无需开启性能统计。\n- [调整] **交流入口**：在「",
+      "iconURL": "https://github.com/miloquinn.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.3.4+261224108",
+          "date": "2026-12-21T06:09:00Z",
+          "localizedDescription": "Release v3.3.4+261224108",
+          "downloadURL": "https://github.com/miloquinn/origo-x/releases/download/v3.3.4%2B261224108/OrigoX-iOS-unsigned-3.3.4.ipa",
+          "size": 53364035
+        }
+      ]
+    },
+    {
+      "name": "HGuoX",
+      "bundleIdentifier": "com.hiwiki.feyakit.hguox",
+      "developerName": "feyakit",
+      "localizedDescription": "HGuoX 是基于 HGhubX 二次定制的多端短剧客户端（Rust + Tauri 2，PolyForm Noncommercial 1.0.0）：Windows / macOS / Linux / Android / iOS 五端，iOS 端做圆角与玻璃材质、沉浸式竖屏播放，自 v1.1.0 起改为禁止商用，并公开提示仿冒的卡密变现版本。",
+      "iconURL": "https://github.com/feyakit.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "3.2.5",
+          "date": "2026-12-15T23:43:23Z",
+          "localizedDescription": "Release v3.2.5",
+          "downloadURL": "https://github.com/feyakit/HGuoX/releases/download/v3.2.5/HGuoX_3.2.5_ios.ipa",
+          "size": 14199876
+        }
+      ]
+    },
+    {
+      "name": "juxiaoshan",
+      "bundleIdentifier": "com.hiwiki.ningyou8023.juxiaoshan",
+      "developerName": "ningyou8023",
+      "localizedDescription": "剧小闪是支持 Android 与 Windows 的短剧应用，主打弹幕陪伴、进度续播与玻璃质感界面，提供 APK 与 EXE 两种安装包。",
+      "iconURL": "https://github.com/ningyou8023.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-22T09:35:47Z",
+          "localizedDescription": "Release v1.0.2",
+          "downloadURL": "https://github.com/ningyou8023/juxiaoshan/releases/download/v1.0.2/juxiaoshan-iOS-1.0.2.ipa",
+          "size": 56040670
+        }
+      ]
+    },
+    {
+      "name": "freeplayer",
+      "bundleIdentifier": "com.hiwiki.net900.freeplayer",
+      "developerName": "net900",
+      "localizedDescription": "Free Player 是 Windows 桌面视频播放器，内置红果短剧源，支持用 JavaScript 本地源扩展，也能直接播放本地视频。",
+      "iconURL": "https://github.com/net900.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-25T15:59:10Z",
+          "localizedDescription": "Release v0.2.0",
+          "downloadURL": "https://github.com/net900/freeplayer/releases/download/v0.2.0/FreePlayer-iOS-unsigned.ipa",
+          "size": 3222671
+        }
+      ]
+    },
+    {
+      "name": "guoapp",
+      "bundleIdentifier": "com.hiwiki.c344579765.guoapp",
+      "developerName": "c344579765",
+      "localizedDescription": "红果鉴（真果鉴）是一款 Flutter 多端短剧影视应用，支持在手机、电视和桌面端浏览、搜索、播放与下载短剧，站源请求与解析均在设备本地完成。",
+      "iconURL": "https://github.com/c344579765.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "app-v0.2.64-72",
+          "date": "2026-10-09T13:49:04Z",
+          "localizedDescription": "Release app-v0.2.64-72",
+          "downloadURL": "https://github.com/c344579765/guoapp/releases/download/app-v0.2.64-72/hongguojian-0.2.64%2B72-ios-unsigned.ipa",
+          "size": 30465956
+        }
+      ]
+    },
+    {
+      "name": "CookieJar",
+      "bundleIdentifier": "com.hiwiki.kakenhidesu.cookiejar",
+      "developerName": "kakenhidesu",
+      "localizedDescription": "CookieJar 是一款基于 SwiftUI 开发的第三方 X 岛（nmbxd）iOS 客户端，支持版块浏览、串与回复、订阅、饼干管理与黑名单，可通过 AltStore 或 TrollStore 安装。",
+      "iconURL": "https://github.com/kakenhidesu.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "beta1.2",
+          "date": "2026-11-09T09:06:07Z",
+          "localizedDescription": "Release beta1.2",
+          "downloadURL": "https://github.com/kakenhidesu/CookieJar/releases/download/beta1.2/CookieJar_b1.2.ipa",
+          "size": 2478692
+        }
+      ]
+    },
+    {
+      "name": "LXserver-iOS-client",
+      "bundleIdentifier": "com.hiwiki.wa1028.lxserver-ios-client",
+      "developerName": "wa1028",
+      "localizedDescription": "LXMusic iOS 客户端是 lxserver 音乐后端服务的配套 iOS 应用，以 IPA 形式分发，支持多平台歌曲搜索与播放、自定义音源、评论查看、无损 FLAC 播放、DLNA 投屏与锁屏歌词。",
+      "iconURL": "https://github.com/wa1028.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.1.1-r1",
+          "date": "2026-11-13T15:24:54Z",
+          "localizedDescription": "Release 1.1.1-r1",
+          "downloadURL": "https://github.com/wa1028/LXserver-iOS-client/releases/download/1.1.1-r1/LXserver-iOS-client.v1.1.1-r1.ipa",
+          "size": 21262417
+        }
+      ]
+    },
+    {
+      "name": "OcPlayer",
+      "bundleIdentifier": "com.hiwiki.1824239290.ocplayer",
+      "developerName": "1824239290",
+      "localizedDescription": "一款面向 Jellyfin 与 Emby 服务器用户的苹果平台原生播放器，基于 SwiftUI 与 Rust 播放内核，整合弹幕、番剧追踪与找片下载，一站式满足看番追剧需求。",
+      "iconURL": "https://github.com/1824239290.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.5.0-preview.2",
+          "date": "2026-12-21T00:08:29Z",
+          "localizedDescription": "Release v0.5.0-preview.2",
+          "downloadURL": "https://github.com/1824239290/OcPlayer/releases/download/v0.5.0-preview.2/OcPlayer-v0.5.0-preview.2-ios-unsigned.ipa",
+          "size": 41311999
+        }
+      ]
+    },
+    {
+      "name": "cineo-flutter",
+      "bundleIdentifier": "com.hiwiki.benson-singapore.cineo-flutter",
+      "developerName": "benson-singapore",
+      "localizedDescription": "Cineo 是 Flutter 编写的跨平台影视发现与播放客户端，统一管理 MacCMS 兼容视频源，支持跨来源搜索播放、HLS 缓存下载、TMDB 元数据增强与应用锁。",
+      "iconURL": "https://github.com/benson-singapore.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.14",
+          "date": "2026-12-15T08:38:31Z",
+          "localizedDescription": "Release v1.3.14",
+          "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.14/Cineo-v1.3.14-ios-unsigned.ipa",
+          "size": 9404157
+        }
+      ]
+    },
+    {
+      "name": "ming-tv-ios",
+      "bundleIdentifier": "com.hiwiki.gaojunxiangfree.ming-tv-ios",
+      "developerName": "gaojunxiangfree",
+      "localizedDescription": "茗影院 iOS 版是与安卓 ming-tv 同源的 SwiftUI + AVPlayer 影视播放器，兼容 TVBox/苹果CMS 采集源，支持直播、网盘、全源聚合搜索、m3u8 去广告与音轨切换，仅供开发测试",
+      "iconURL": "https://github.com/gaojunxiangfree.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-10-11T15:07:29Z",
+          "localizedDescription": "Release v1.1.2",
+          "downloadURL": "https://github.com/gaojunxiangfree/ming-tv-ios/releases/download/v1.1.2/ming-tv-ios-v1.1.2.ipa",
+          "size": 1600605
+        }
+      ]
+    },
+    {
+      "name": "HongGuoFree",
+      "bundleIdentifier": "com.hiwiki.dudt.hongguofree",
+      "developerName": "dudt",
+      "localizedDescription": "HongGuoFree（红果免广告）是用 SwiftUI 编写的 iOS 竖屏短剧播放器，内置红果剧库搜索与官方网页播放，供个人侧载自用。",
+      "iconURL": "https://github.com/dudt.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.0-build36",
+          "date": "2026-10-26T16:02:37Z",
+          "localizedDescription": "Release v1.0.0-build36",
+          "downloadURL": "https://github.com/dudt/HongGuoFree/releases/download/v1.0.0-build36/HongGuoFree-1.0.0-36-unsigned.ipa",
+          "size": 1012829
+        }
+      ]
+    },
+    {
+      "name": "Dou-Lite",
+      "bundleIdentifier": "com.hiwiki.yc2334756386-tech.dou-lite",
+      "developerName": "yc2334756386-tech",
+      "localizedDescription": "DouGlass 是基于 DouDuo 独立维护的 iOS / iPadOS 抖音客户端，提供拖动预览、长按分档倍速、同屏评论与三列收藏检索，需自行签名安装。",
+      "iconURL": "https://github.com/yc2334756386-tech.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.24.2",
+          "date": "2026-12-21T05:02:00Z",
+          "localizedDescription": "Release v0.24.2",
+          "downloadURL": "https://github.com/yc2334756386-tech/Dou-Lite/releases/download/v0.24.2/DouGlass-0.24.2-unsigned.ipa",
+          "size": 13636555
+        }
+      ]
+    },
+    {
+      "name": "xiaobaozi",
+      "bundleIdentifier": "com.hiwiki.cat-clever.xiaobaozi",
+      "developerName": "cat-clever",
+      "localizedDescription": "小包子影视是一个 Android 与 iOS 双端的无服务端流媒体客户端，在端内复刻解析协议直连双源播放，支持 DLNA 与 AirPlay 投屏。",
+      "iconURL": "https://github.com/cat-clever.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.2.71",
+          "date": "2026-10-29T06:34:10Z",
+          "localizedDescription": "Release v0.2.71",
+          "downloadURL": "https://github.com/cat-clever/xiaobaozi/releases/download/v0.2.71/xiaobaozi-v0.2.71-unsigned.ipa",
+          "size": 6251559
+        }
+      ]
+    },
+    {
+      "name": "ichiwa",
+      "bundleIdentifier": "com.hiwiki.giuem.ichiwa",
+      "developerName": "giuem",
+      "localizedDescription": "一集（Ichiwa）是 macOS 上的短剧桌面播放器，用 Go 与 MyGo 原生绘制，靠沙箱插件取片源，没有广告与弹窗。",
+      "iconURL": "https://github.com/giuem.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2026.1205.5",
+          "date": "2026-12-05T14:44:44Z",
+          "localizedDescription": "Release v2026.1205.5",
+          "downloadURL": "https://github.com/giuem/ichiwa/releases/download/v2026.1205.5/ichiwa-2026.1205.5.ipa",
+          "size": 12476902
+        }
+      ]
+    },
+    {
+      "name": "BiliClient",
+      "bundleIdentifier": "com.hiwiki.mora-han.biliclient",
+      "developerName": "Mora-han",
+      "localizedDescription": "BiliClient（哔哩）是一个用原生 SwiftUI 编写的第三方哔哩哔哩 iOS 客户端，面向 iOS 15 及以上，采用 AVPlayer 与 DASH 分片流式播放并内置弹幕渲染。",
+      "iconURL": "https://github.com/Mora-han.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.8.7",
+          "date": "2026-09-25T11:43:56Z",
+          "localizedDescription": "Release v1.8.7",
+          "downloadURL": "https://github.com/Mora-han/BiliClient/releases/download/v1.8.7/BiliClient-1.8.7-b34.ipa",
+          "size": 3329138
+        }
+      ]
+    },
+    {
+      "name": "video-collection",
+      "bundleIdentifier": "com.hiwiki.plunjoin.video-collection",
+      "developerName": "plunjoin",
+      "localizedDescription": "video-collection 是 Bllii 品牌下的多端影视聚合平台示例，Go 服务加 Vue 后台、Astro 门户与 Flutter 客户端，仅供学习研究。",
+      "iconURL": "https://github.com/plunjoin.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-11-03T10:12:45Z",
+          "localizedDescription": "Release v1.0.4",
+          "downloadURL": "https://github.com/plunjoin/FamiliarBox/releases/download/v1.0.4/bllii_for_ios_v1.0.4.ipa",
+          "size": 16477259
+        }
+      ]
+    },
+    {
+      "name": "flind-player",
+      "bundleIdentifier": "com.hiwiki.q-wind520.flind-player",
+      "developerName": "Q-wind520",
+      "localizedDescription": "Flind Player 是一款基于 Flutter 的跨平台音乐播放器，以 Bilibili 为主在线音源并支持网易云音乐，把在线与本地曲库混合管理，支持离线缓存与系统级媒体控制。",
+      "iconURL": "https://github.com/Q-wind520.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-11-06T05:59:03Z",
+          "localizedDescription": "Release v1.4.0",
+          "downloadURL": "https://github.com/Q-wind520/flind-player/releases/download/v1.4.0/FlindPlayer-v1.4.0-ios-unsigned.ipa",
+          "size": 13505559
+        }
+      ]
+    },
+    {
+      "name": "Saolei-Game-KMP",
+      "bundleIdentifier": "com.hiwiki.tofu2333.saolei-game-kmp",
+      "developerName": "tofu2333",
+      "localizedDescription": "Saolei-Game-KMP 是 Kotlin Multiplatform 跨平台游戏引擎，一套代码跑 Android/iOS/Windows/macOS/Linux 五端。",
+      "iconURL": "https://github.com/tofu2333.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.0.4",
+          "date": "2026-11-03T16:16:41Z",
+          "localizedDescription": "Release v0.0.4",
+          "downloadURL": "https://github.com/tofu2333/Saolei-Game-KMP/releases/download/v0.0.4/Saolei-iOS-arm64-v0.0.4-unsigned.ipa",
+          "size": 13044846
+        }
+      ]
+    },
+    {
+      "name": "bili-daily",
+      "bundleIdentifier": "com.hiwiki.vofficial404.bili-daily",
+      "developerName": "VOfficial404",
+      "localizedDescription": "bili-daily 是一款用 Go 编写的哔哩哔哩日常任务工具，以 Docker 服务形式自动完成签到、投币、观看与积分任务，解决多账号重复操作的问题。",
+      "iconURL": "https://github.com/VOfficial404.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "date": "2026-11-18T02:56:46Z",
+          "localizedDescription": "Release v0.1.4",
+          "downloadURL": "https://github.com/VOfficial404/bili-daily/releases/download/v0.1.4/bili-daily-0.1.4-ios-unsigned.ipa",
+          "size": 6067672
+        }
+      ]
+    },
+    {
+      "name": "iOS-ADb",
+      "bundleIdentifier": "com.hiwiki.ydero3452.ios-adb",
+      "developerName": "YDERO3452",
+      "localizedDescription": "iOS-ADb 是一款 iOS 17 起的 Swift 应用，用无线 ADB 与 scrcpy 镜像让 iPhone 直接控制安卓设备。",
+      "iconURL": "https://github.com/YDERO3452.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "latest",
+          "date": "2026-12-25T12:47:02Z",
+          "localizedDescription": "Release latest",
+          "downloadURL": "https://github.com/YDERO3452/iOS-ADb/releases/download/latest/AdbToolkit.ipa",
+          "size": 84164327
+        }
+      ]
+    },
+    {
+      "name": "PerchPlay",
+      "bundleIdentifier": "com.hiwiki.kimcop-kc.perchplay",
+      "developerName": "Kimcop-kc",
+      "localizedDescription": "PerchPlay 是一款 Flutter 打造的移动端本地视频播放器，支持 Android 与 iOS，主打玻璃拟态界面、全格式播放与 DLNA 投屏。",
+      "iconURL": "https://github.com/Kimcop-kc.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-11-05T04:44:33Z",
+          "localizedDescription": "Release v1.2.2",
+          "downloadURL": "https://github.com/Kimcop-kc/PerchPlay/releases/download/v1.2.2/PerchPlay-v1.2.2-unsigned.ipa",
+          "size": 22315857
+        }
+      ]
+    },
+    {
+      "name": "JiangHaoHuai-TV",
+      "bundleIdentifier": "com.hiwiki.netdoc1978.jianghaohuai-tv",
+      "developerName": "netdoc1978",
+      "localizedDescription": "姜皓怀TV 桌面版是把 LibreTV 打包成免安装 Windows 便携客户端的影视聚合工具，内置 12 个 Apple CMS 点播接口与订阅源。",
+      "iconURL": "https://github.com/netdoc1978.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "2.23.2",
+          "date": "2026-11-16T06:45:13Z",
+          "localizedDescription": "Release v2.23.2",
+          "downloadURL": "https://github.com/netdoc1978/JiangHaoHuai-TV/releases/download/v2.23.2/JiangHaoHuaiTV-iPad-unsigned.ipa",
+          "size": 718847
+        }
+      ]
+    },
+    {
+      "name": "qiuqiuduanju",
+      "bundleIdentifier": "com.hiwiki.yyy887.qiuqiuduanju",
+      "developerName": "YYY887",
+      "localizedDescription": "秋秋短剧是 Flutter 多端独立短剧应用，站源请求、解析、下载与播放全部在设备端完成，支持红果等多站源浏览、追剧提醒、批量下载、合并成品、Emby 导出与局域网推送播放。",
+      "iconURL": "https://github.com/YYY887.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "0.2.71+77",
+          "date": "2026-09-24T14:37:29Z",
+          "localizedDescription": "Release v0.2.71+77",
+          "downloadURL": "https://github.com/YYY887/qiuqiuduanju/releases/download/v0.2.71%2B77/zhenguojian-0.2.71%2B77-ios-unsigned.ipa",
+          "size": 33393311
+        }
+      ]
+    }
+  ],
+  "news": []
+}
