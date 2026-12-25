@@ -1,7 +1,7 @@
 {
   "name": "YomeShoko ipa-Collection",
   "identifier": "org.hiwiki.ios.sidestore",
-  "subtitle": "自动合并 hiwiki 与 ryP0 源（去重后共 381 款应用）",
+  "subtitle": "自动合并 hiwiki、ryP0 与 Gnoix（去重后共 383 款应用）",
   "sourceURL": "https://raw.githubusercontent.com/YomeShoko/ipa-Collection/main/YomeShoko_source.json",
   "website": "https://git.hiwiki.org/zh-CN/platform/ios",
   "tintColor": "#007AFF",
@@ -15,6 +15,19 @@
       "subtitle": "",
       "category": "EMU",
       "versions": [
+        {
+          "version": "v0.3.13",
+          "date": "2026-12-25T18:46:11Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+          "upstreamAssetURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+          "size": 5389578,
+          "sha256": "e92919959bc026a768c05ef008c991bdf4ff18faecc060ebe2b4720144f4376b",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "sourceAssetName": "DroidDeck.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "103",
+          "sourceAppName": "DroidDeck"
+        },
         {
           "version": "2c4c270f293ae82e91d3b0c3ea9e1d475a141039",
           "date": "2026-12-25T18:29:52Z",
@@ -76,9 +89,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2c4c270f293ae82e91d3b0c3ea9e1d475a141039-50ed33b07496.ipa",
-        "checkedAt": "2026-12-25T18:39:02Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-25T18:48:22Z",
+        "checkedDownloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -705,6 +718,248 @@
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-96111dac92ee4decc261fd17-6b8240054c51a53cff9777bad2f10e46a9a7097e2fbe46091f2a6ecd29a681fd.ipa",
         "sha256": "6b8240054c51a53cff9777bad2f10e46a9a7097e2fbe46091f2a6ecd29a681fd",
         "size": 1800808,
+        "week": "2026-12-25"
+      }
+    },
+    {
+      "appType": "Daily Update",
+      "automation": {
+        "historySyncPending": false,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/51773589785",
+        "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
+      },
+      "bundleIdentifier": "com.sociart.fpsync",
+      "bundleIdentifiers": [
+        "com.sociart.fpsync"
+      ],
+      "catalogID": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
+      "category": "Sideloading",
+      "developerName": "soci-art",
+      "githubProjectCard": true,
+      "githubURL": "https://github.com/soci-art/3uFPSync-iOS",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
+      "importSource": {
+        "deliveryMode": "direct-source",
+        "historyLimit": 0,
+        "method": "github",
+        "originURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS"
+      },
+      "localizedDescription": "",
+      "name": "3uFPSync-iOS",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e4278a9bb62368e9d1302088f24b57ec249db705-d6f058de8a98.ipa",
+        "checkedAt": "2026-12-25T14:59:29Z",
+        "message": "Download is available"
+      },
+      "subtitle": "",
+      "updatePolicy": "daily",
+      "versions": [
+        {
+          "version": "e4278a9bb62368e9d1302088f24b57ec249db705",
+          "date": "2026-12-25T10:53:30Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e4278a9bb62368e9d1302088f24b57ec249db705-d6f058de8a98.ipa",
+          "size": 6890285,
+          "sha256": "d6f058de8a98764a8ccbd97909fca08e33ba6d7e0a499239b8227420bd3dcc2a",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17842973953/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
+        {
+          "version": "e834bf3febf339c5c5ed02b99b8e61cd492d52ef",
+          "date": "2026-12-25T09:35:55Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e834bf3febf339c5c5ed02b99b8e61cd492d52ef-089ef7aa3b9c.ipa",
+          "size": 6899131,
+          "sha256": "089ef7aa3b9cbf35ab81819075a1431a86848649106cf503f34c5644c9a0882e",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17840238053/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
+        {
+          "version": "22b68c5b8c44bafc7f7f9824eb8e4e6b3ccca772",
+          "date": "2026-12-25T09:19:51Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-22b68c5b8c44bafc7f7f9824eb8e4e6b3ccca772-f74efaaeb35c.ipa",
+          "size": 6890855,
+          "sha256": "f74efaaeb35ca1cbc922082885643ab446924e50af250ce8caa5177d2981e19c",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17839403157/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
+        {
+          "version": "96ee7c1e2c2c7b1f64a5a9ad064df5cd3da7df44",
+          "date": "2026-12-25T09:08:56Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96ee7c1e2c2c7b1f64a5a9ad064df5cd3da7df44-fc14bdcd86a6.ipa",
+          "size": 6885404,
+          "sha256": "fc14bdcd86a630b74ad7130ded95cce91d47475a592d0847f592e2dffb062418",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17838826793/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
+        {
+          "version": "d245749ad8872ff0594dd6de8883e3b8b17f4757",
+          "date": "2026-12-25T08:45:25Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-d245749ad8872ff0594dd6de8883e3b8b17f4757-3fce384ae043.ipa",
+          "size": 6884924,
+          "sha256": "3fce384ae043184914bd61615fecfc57b7c530eea40570802ddb7a6fb4a47e62",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17837787465/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
+        {
+          "version": "86dcee74b516625c1770906311f82ea110dc7e46",
+          "date": "2026-12-25T08:14:53Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-86dcee74b516625c1770906311f82ea110dc7e46-98a9f216fc05.ipa",
+          "size": 6884822,
+          "sha256": "98a9f216fc05c022f38b1754201dfb59fdfeb1767e589482d5148cf803708c31",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17836311764/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
+        {
+          "version": "eaae95a78abe4ba16be5c3515637733434882a52",
+          "date": "2026-12-25T04:21:17Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-eaae95a78abe4ba16be5c3515637733434882a52-66a4db408e8b.ipa",
+          "size": 6882489,
+          "sha256": "66a4db408e8b5da001e1c2cf9a7496f96baa498d4890c84f7a5a9c37fbe152d9",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17824078137/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
+        {
+          "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
+          "date": "2026-12-22T11:31:31Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-29d210bd577fbfa14573e571ff1fa8a9236ead68-cfdca7d016cb.ipa",
+          "size": 6034256,
+          "sha256": "cfdca7d016cb25907937939733df611854399b7dc07641ffbedf2d38090761f5",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17540344565/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "12"
+        },
+        {
+          "version": "3aec71f5d67ad436af03bc45b3f534fa4dedebc5",
+          "date": "2026-12-22T11:17:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-3aec71f5d67ad436af03bc45b3f534fa4dedebc5-0a800825dfcb.ipa",
+          "size": 6033899,
+          "sha256": "0a800825dfcb1b7324017dabbd1a0d3849ace6de9835d3317bd5401ee4953653",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17539883374/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "11"
+        },
+        {
+          "version": "b72d0321aac61e515e3944b6d43b1eace7612d73",
+          "date": "2026-12-22T11:10:20Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-b72d0321aac61e515e3944b6d43b1eace7612d73-813aaa8ad82d.ipa",
+          "size": 6033970,
+          "sha256": "813aaa8ad82d4108a819e950fb42823e861e35bf680da13b2b161dd07b229571",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17540710716/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "10"
+        },
+        {
+          "buildVersion": "9",
+          "date": "2026-12-22T10:59:44Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e559e7cc16c766d70fa6f715526c4e47e136bea6-14c34634bd0d.ipa",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "sha256": "14c34634bd0db0305f8fdf82429b6855d9a85ecfbbf718c28429299a81ec2346",
+          "size": 6033920,
+          "sourceAppName": "3uFPSync-iOS",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17537294929/zip",
+          "version": "e559e7cc16c766d70fa6f715526c4e47e136bea6"
+        },
+        {
+          "buildVersion": "8",
+          "date": "2026-12-22T10:26:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96dcafc80c14b84092bfd780d79236df0946bc7c-938e1431dab7.ipa",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "sha256": "938e1431dab7e2c8c82b67619576253f7ae30a68bd2893b896a2c04b21790917",
+          "size": 6033922,
+          "sourceAppName": "3uFPSync-iOS",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17536232385/zip",
+          "version": "96dcafc80c14b84092bfd780d79236df0946bc7c"
+        },
+        {
+          "buildVersion": "7",
+          "date": "2026-12-22T09:42:25Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-bc01020913357f7ae858fb3db6d4c73acefd3923-41e8b5f36ea3.ipa",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "sha256": "41e8b5f36ea381350dee050fe0c46af51eec31932e1a59b8a6bb9ba83ec0e89f",
+          "size": 6033415,
+          "sourceAppName": "3uFPSync-iOS",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17533921701/zip",
+          "version": "bc01020913357f7ae858fb3db6d4c73acefd3923"
+        },
+        {
+          "buildVersion": "6",
+          "date": "2026-12-21T16:20:45Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "localizedDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**",
+          "releaseChannel": "release",
+          "sha256": "f95529508f76613456ea3c97919addc9bd99a50d8f26d6ec74aef0412cdaaf17",
+          "size": 6033058,
+          "sourceAppName": "3uFPSync-iOS",
+          "sourceAssetName": "3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "version": "1.0.6"
+        }
+      ],
+      "backup": {
+        "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f440b65eb55f636ea04cf996-cfdca7d016cb25907937939733df611854399b7dc07641ffbedf2d38090761f5.ipa",
+        "sha256": "cfdca7d016cb25907937939733df611854399b7dc07641ffbedf2d38090761f5",
+        "size": 6034256,
         "week": "2026-12-25"
       }
     },
@@ -48317,6 +48572,23 @@
       "versions": []
     },
     {
+      "name": "Gnoix",
+      "bundleIdentifier": "com.hiwiki.oilycn.gnoix",
+      "developerName": "oilycn",
+      "localizedDescription": "来自 oilycn/Gnoix GitHub Releases 的最新版本",
+      "iconURL": "https://github.com/oilycn.png",
+      "tintColor": "#007AFF",
+      "versions": [
+        {
+          "version": "1.3.40",
+          "date": "2026-12-24T04:27:40Z",
+          "localizedDescription": "Release v1.3.40",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.40/Gnoix_v1.3.40.ipa",
+          "size": 18978288
+        }
+      ]
+    },
+    {
       "name": "VoiceStudio",
       "bundleIdentifier": "com.hiwiki.debpalash.voicestudio",
       "developerName": "debpalash",
@@ -50110,11 +50382,11 @@
       "tintColor": "#007AFF",
       "versions": [
         {
-          "version": "1.2.1",
-          "date": "2026-10-22T15:40:37Z",
-          "localizedDescription": "Release v1.2.1",
-          "downloadURL": "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.2.1/MicYou-1.2.1-LiveContainer.ipa",
-          "size": 3077237
+          "version": "1.2.2",
+          "date": "2026-12-25T18:54:58Z",
+          "localizedDescription": "Release v1.2.2",
+          "downloadURL": "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.2.2/MicYou-1.2.2-LiveContainer.ipa",
+          "size": 3456243
         }
       ]
     },
