@@ -11,7 +11,7 @@ TARGET_URL = "https://git.hiwiki.org/zh-CN/platform/ios"
 EXTRA_SOURCE_URLS = [
     "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
 ]
-OUTPUT_FILE = "source.json"
+OUTPUT_FILE = "YomeShoko_source.json"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 GH_HEADERS = {
@@ -261,7 +261,7 @@ def main():
 
     repo_slug = os.environ.get("GITHUB_REPOSITORY", "YomeShoko/ghIPA-store")
     source_data = {
-        "name": "GGitHub Store (Merged)",
+        "name": "YomeShoko GitHub Store",
         "identifier": "org.hiwiki.ios.sidestore",
         "subtitle": f"自动合并 hiwiki 与 ryP0 源（去重后共 {len(apps)} 款应用）",
         "sourceURL": f"https://raw.githubusercontent.com/{repo_slug}/main/{OUTPUT_FILE}",
