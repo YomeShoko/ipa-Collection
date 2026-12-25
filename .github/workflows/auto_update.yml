@@ -1,4 +1,4 @@
-name: Auto Update SideStore Source
+name: Auto Update ipa Source
 
 on:
   schedule:
