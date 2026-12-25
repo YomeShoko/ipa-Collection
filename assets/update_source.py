@@ -259,9 +259,9 @@ def main():
     # 3. 合并并去重
     apps = merge_and_deduplicate(extra_apps, hiwiki_apps)
 
-    repo_slug = os.environ.get("GITHUB_REPOSITORY", "YomeShoko/ghIPA-store")
+    repo_slug = os.environ.get("GITHUB_REPOSITORY", "YomeShoko/ipa-Collection")
     source_data = {
-        "name": "YomeShoko GitHub Store",
+        "name": "YomeShoko ipa-Collection",
         "identifier": "org.hiwiki.ios.sidestore",
         "subtitle": f"自动合并 hiwiki 与 ryP0 源（去重后共 {len(apps)} 款应用）",
         "sourceURL": f"https://raw.githubusercontent.com/{repo_slug}/main/{OUTPUT_FILE}",
