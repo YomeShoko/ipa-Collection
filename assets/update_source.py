@@ -16,6 +16,10 @@ EXTRA_SOURCE_URLS = [
 EXTRA_GITHUB_REPOS = [
     {"owner": "oilycn", "repo": "Gnoix", "desc": "来自 oilycn/Gnoix GitHub Releases 的最新版本"},
 ]
+# 需要从最终合并结果中排除的 GitHub 仓库（格式：owner/repo，不区分大小写）
+EXCLUDE_GH_REPOS = {
+    "huzaifahshahid71-ops/strata",
+}
 OUTPUT_FILE = "YomeShoko_source.json"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
@@ -131,7 +135,7 @@ def fetch_latest_ipa_release(owner: str, repo: str, fallback_desc: str = "") -> 
 
 
 def extract_gh_repo_key(app: dict) -> str | None:
-    """从应用的 downloadURL 中提取 GitHub 仓库标识 owner/repo（用于跨源去重）"""
+    """从应用的 downloadURL 中提取 GitHub 仓库标识 owner/repo（用于跨源去重和排除）"""
     urls = []
     if app.get("downloadURL"):
         urls.append(str(app["downloadURL"]))
@@ -199,19 +203,25 @@ def fetch_extra_sources(urls: list[str]) -> list[dict]:
 
 
 def merge_and_deduplicate(extra_apps: list[dict], custom_apps: list[dict], hiwiki_apps: list[dict]) -> list[dict]:
-    """合并外部源、自定义仓库与 hiwiki 源，优先保留外部源；仅按真实 bundleID 和 GitHub 仓库去重避免误杀"""
+    """合并外部源、自定义仓库与 hiwiki 源，优先保留外部源；排除黑名单仓库并按 bundleID 和 GitHub 仓库去重"""
     merged = []
     seen_bundles = set()
     seen_gh_keys = set()
     dup_count = 0
+    excluded_count = 0
 
     def try_add(app: dict, source_label: str):
-        nonlocal dup_count
+        nonlocal dup_count, excluded_count
         if not isinstance(app, dict):
             return
 
         bundle_id = str(app.get("bundleIdentifier", "")).strip().lower()
         gh_key = extract_gh_repo_key(app)
+
+        if gh_key and gh_key in EXCLUDE_GH_REPOS:
+            excluded_count += 1
+            print(f"[黑名单移除] ({source_label}) {app.get('name')} [{gh_key}]")
+            return
 
         is_dup = (
             (bundle_id and bundle_id in seen_bundles)
@@ -240,7 +250,7 @@ def merge_and_deduplicate(extra_apps: list[dict], custom_apps: list[dict], hiwik
 
     print(
         f"合并去重完成：外部源 {len(extra_apps)} 款 + 自定义仓库 {len(custom_apps)} 款 + hiwiki {len(hiwiki_apps)} 款 "
-        f"-> 共去重 {dup_count} 款，最终保留 {len(merged)} 款"
+        f"-> 黑名单移除 {excluded_count} 款，去重 {dup_count} 款，最终保留 {len(merged)} 款"
     )
     return merged
 
